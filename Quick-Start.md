@@ -28,7 +28,7 @@ Once you have all your points in your state buffer and have made sure they are c
 
 Type `/foxguard create region <regionname> rectangular`
 
-This makes a new Region with a name you specify of type `rectangular`.
+This makes a new Region with a name you specify of type `rectangular`. It also places it in the current world.
 
 You can type `/foxguard list regions` to see the list of current regions. You should see a couple Global Regions highlighted in yellow along with the Region you just made.
 
@@ -39,3 +39,23 @@ You can also type `/foxguard detail region <regionname>` to see detailed informa
 ## Making a FlagSet
 Now that we have made a Region, we need to control what happens in the Region. As pointed out earlier, Regions do nothing to actually control the areas that they describe. To do that, we use FlagSets. FlagSets are a collection of rules that are generally unconcerned with where they actually happen. (Some specialized FlagSets can be location sensitive, but we won't be using them in this tutorial.) In other words, FlagSets, similar to Regions, cannot function on their own.
 
+When FlagSets handle events, they can `allow`, `deny`, or `passthrough`. This will be explained a little bit more later.
+
+We will be using the Simple FlagSet for this tutorial. It is a general purpose FlagSet and good for many things.
+
+There generally isn't any special preparation before creating a FlagSet, so go ahead and type `/foxguard create flagset <flagsetname> simple`
+
+This makes a new FlagSet of type `simple` with the name you specify. It also assigns it a priority of 0.
+
+>Note on Priorities. When more than one FlagSet is notified of an event, they may not always give the same response. This is where priorities come in. A FlagSet of a higher priority ALWAYS overrides a FlagSet of a lower priority. If they are the same priority, a config option specifies which takes precedence. By default "DENY" has priority over "ALLOW." A FlagSet may, however, abstain from making a decision (Letting the event "passthrough"). If all the FlagSets at a priority level ignore the event and let it passthrough, then the lower FlagSets are queried. If all FlagSets passthrough. The Global FlagSet decides the result.
+
+If you type `/foxguard list flagsets` you can check to make sure that it was successfully made.
+
+Type `/foxguard detail flagset <flagsetname>` to get details on the flagset. You will also notice that your username will be on the owners list. By default, Events caused by owners will be allowed, events caused by members will passthrough, and events caused by everyone else will be denied. If you are both an owner and a member, the permissions from the owners group will be used.
+
+To add someone to the a group, type `/foxguard modify flagset <flagsetname> groups <owners | members> add [usernames]...`
+To remove someone, type `/foxguard modify flagset <flagsetname> groups <owners | members> remove [usernames]...`
+
+Now you've set up a FlagSet to control what should happen in your spawn area, but it still doesn't work yet.
+
+## Linking Regions and FlagSets
