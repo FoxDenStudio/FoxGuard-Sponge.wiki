@@ -58,3 +58,21 @@ Clears your state buffer. If no parameters are specified, all parts are cleared.
 
 `/foxguard flush regions flagsets` - Clears out Regions and FlagSets.
 
+### List
+**`/foxguard list <regions [w:<world>] | flagsets>`**
+
+Lists Regions or FlagSets on the server. If no world is specified, the Regions from all of the worlds are listed.
+
+### Detail
+**`/foxguard detail <region [w:<worldname>] | flagset> <name> [args...]`**
+
+Shows detailed information about a Region or FlagSet. World defaults to current world. This command can take optional arguments at the end, which are passed on to the Region or FlagSet. Some may use these arguments to filter or return specific information.
+
+`/foxguard detail flagset hello` - Show detailed information about FlagSet "hello".
+
+`/foxguard detail region w:DIM-1 hi a few args` - Show detailed information about Region "hi" in world "DIM-1" with the query "a few args".
+
+### Create
+**`/foxguard create <region [w:<world>] | flagset> <name> [priority] <type> [args...]`**
+
+Creates a new Region or FlagSet. Names must be alphanumeric (including underscores and dollar signs) and must not begin with a number. Underscores and dollar signs are allowed as a first character, but that is generally reserved for internal use. Type corresponds to the type of Region or FlagSet you want to create, and each type may take different parameters.
