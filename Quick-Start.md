@@ -11,30 +11,60 @@ However, before we can do that, you will need to familiarize yourself with somet
 ### The State Buffer
 The state buffer is a collection of data tied to each individual user that is used in several of the commands. You add things to the state buffer, which is then used in some commands. This data isn't permanent, and is lost between server restarts, disconnects, and commands. For example, when defining regions, many of the different types of Regions take one or more positions in order to define their boundaries. The Rectangular Region, for example, takes a list of positions and finds the rectangular area that contains all of those positions. The simpler Regions all tend to have this behavior.
 
-To check the contents of your state buffer, use `/foxguard state`
+To check the contents of your state buffer, use 
 
-At this point, your state buffer should be empty, because you haven't put anything into it. Let's add a position to it then. Go to a corner of your spawn area, and type `/foxguard position` to add your current position to the state buffer. Now if you type `/foxguard state` again, you'll see that position on the list.
+**`/foxguard state`**
 
-If you want to clear out your state buffer, just type `/foxguard flush`
+At this point, your state buffer should be empty, because you haven't put anything into it. Let's add a position to it then. Go to a corner of your spawn area, and type 
 
-You can type `/foxguard state` at any time to check your state buffer to make sure that everything is in order.
+**`/foxguard position`** 
+
+to add your current position to the state buffer. Now if you type `/foxguard state` again, you'll see that position on the list.
+
+If you want to clear out your state buffer, just type 
+
+**`/foxguard flush`**
+
+You can type 
+
+**`/foxguard state`** 
+
+at any time to check your state buffer to make sure that everything is in order.
 
 ### Making a Region (Cont.)
 Now that you know how to manipulate your state buffer, go ahead and add two points: One at each corner of your spawn area. Alternatively, you move around the perimeter of the spawn area and keep adding points. Just remember that the resulting Rectangular Region will contain ALL of those points.
 
-If you accidentally add a point you didn't mean to, you can remove it. Type `foxguard subtract` to remove the last position from your state buffer or use `/foxguard subtract <index>` to remove a specific entry. Indexes start at 1.
+If you accidentally add a point you didn't mean to, you can remove it. Type 
+
+**`/foxguard subtract`** 
+
+to remove the last position from your state buffer or use 
+
+**`/foxguard subtract <index>`** 
+
+to remove a specific entry. Indexes start at 1.
 
 Once you have all your points in your state buffer and have made sure they are correct, it's time to actually create a Region.
 
-Type `/foxguard create region <regionname> rectangular`
+Type 
+
+**`/foxguard create region <regionname> rectangular`**
 
 This makes a new Region with a name you specify (Names must be alphanumeric must not start with a number. They are also made lowercase automatically.) of type `rectangular`. It also places it in the current world.
 
-You can type `/foxguard list regions` to see the list of current regions. You should see a couple Global Regions highlighted in yellow along with the Region you just made.
+You can type 
+
+**`/foxguard list regions`** 
+
+to see the list of current regions. You should see a couple Global Regions highlighted in yellow along with the Region you just made.
 
 > A quick note on Global Regions. These are default regions that cover the entire world they belong to. They cannot be deleted or renamed, but can be otherwise used like normal Regions.
 
-You can also type `/foxguard detail region <regionname>` to see detailed information on a certain region. Go ahead and try it on the Region you just made. If the output looks good, then it's time to move onto the next step!
+You can also type 
+
+**`/foxguard detail region <regionname>`** 
+
+to see detailed information on a certain region. Go ahead and try it on the Region you just made. If the output looks good, then it's time to move onto the next step!
 
 ## Making a FlagSet
 Now that we have made a Region, we need to control what happens in the Region. As pointed out earlier, Regions do nothing to actually control the areas that they describe. To do that, we use FlagSets. FlagSets are a collection of rules that are generally unconcerned with where they actually happen. (Some specialized FlagSets can be location sensitive, but we won't be using them in this tutorial.) In other words, FlagSets, similar to Regions, cannot function on their own.
@@ -43,24 +73,40 @@ When FlagSets handle events, they can `allow`, `deny`, or `passthrough`. This wi
 
 We will be using the Simple FlagSet for this tutorial. It is a general purpose FlagSet and good for many things.
 
-There generally isn't any special preparation before creating a FlagSet, so go ahead and type `/foxguard create flagset <flagsetname> simple`
+There generally isn't any special preparation before creating a FlagSet, so go ahead and type 
+
+**`/foxguard create flagset <flagsetname> simple`**
 
 This makes a new FlagSet of type `simple` with the name you specify. It also assigns it a priority of 0. FlagSets are not tied to any particular world. This makes them usable across several worlds.
 
 >Note on Priorities. When more than one FlagSet is notified of an event, they may not always give the same response. This is where priorities come in. A FlagSet of a higher priority ALWAYS overrides a FlagSet of a lower priority. If they are the same priority, a config option specifies which takes precedence. By default "DENY" has priority over "ALLOW." A FlagSet may, however, abstain from making a decision (Letting the event "passthrough"). If all the FlagSets at a priority level ignore the event and let it passthrough, then the lower FlagSets are queried. If all FlagSets passthrough. The Global FlagSet decides the result.
 
-If you type `/foxguard list flagsets` you can check to make sure that it was successfully made.
+If you type 
 
-Type `/foxguard detail flagset <flagsetname>` to get details on the flagset. You will also notice that your username will be on the owners list. By default, Events caused by owners will be allowed, events caused by members will passthrough, and events caused by everyone else will be denied. If you are both an owner and a member, the permissions from the owners group will be used.
+**`/foxguard list flagsets`** 
 
-To add someone to the a group, type `/foxguard modify flagset <flagsetname> groups <owners | members> add [usernames]...`
+you can check to make sure that it was successfully made.
 
-To remove someone, type `/foxguard modify flagset <flagsetname> groups <owners | members> remove [usernames]...`
+Type 
+
+**`/foxguard detail flagset <flagsetname>`** 
+
+to get details on the flagset. You will also notice that your username will be on the owners list. By default, Events caused by owners will be allowed, events caused by members will passthrough, and events caused by everyone else will be denied. If you are both an owner and a member, the permissions from the owners group will be used.
+
+To add someone to the a group, type 
+
+**`/foxguard modify flagset <flagsetname> groups <owners | members> add [usernames]...`**
+
+To remove someone, type 
+
+**`/foxguard modify flagset <flagsetname> groups <owners | members> remove [usernames]...`**
 
 Now you've set up a FlagSet to control what should happen in your spawn area, but it still doesn't work yet.
 
 ## Linking Regions and FlagSets
-This is where most of magic happens. It should be pretty obvious now that Regions and FlagSets compliment each other. You may have also noticed the "Linked FlagSets" section when you typed `/foxguard detail region <regionname>`.
+This is where most of magic happens. It should be pretty obvious now that Regions and FlagSets compliment each other. You may have also noticed the "Linked FlagSets" section when you typed 
+
+**`/foxguard detail region <regionname>`**.
 
 Essentially, you link Regions to FlagSets to make them work.
 
@@ -73,27 +119,43 @@ So in order to protect our spawn area, we need to link the spawn Region to the f
 There are two ways of doing this.
 
 #### The One-liner
-Type `/foxguard link <regionname> <flagsetname>`
+**`/foxguard link <regionname> <flagsetname>`**
 
 #### The Longer Way
 This method makes use of the state buffer.
 
-Type `/foxguard add region <regionname>`
+**`/foxguard add region <regionname>`**
 
-Type `/foxguard add flagset <flagsetname>`
+**`/foxguard add flagset <flagsetname>`**
 
-Type `/foxguard link`
+**`/foxguard link`**
 
 This method is useful because it allows you to link multiple Regions to multiple FlagSets all at once.
-For example if you have 3 FlagSets that you want to apply to 3 different Regions, you could just add all of them to the state buffer and use `/foxguard link` to link all of them at once.
+For example if you have 3 FlagSets that you want to apply to 3 different Regions, you could just add all of them to the state buffer and use 
+
+**`/foxguard link`**
+
+to link all of them at once.
 
 ## Wrapping Up
-Go to your spawn area and test to make sure the protection works. Once you've done that, type `/foxguard save` to save your configuration. FoxGuard stores its configuration in the world folders under the "foxguard" directory. Each file is an H2 Database file, in case you want to look inside of them.
+Go to your spawn area and test to make sure the protection works. Once you've done that, type 
+
+**`/foxguard save`** 
+
+to save your configuration. FoxGuard stores its configuration in the world folders under the "foxguard" directory. Each file is an H2 Database file, in case you want to look inside of them.
 
 ## Going Beyond
 Yay! You have a working spawn protection!
 
 As this wiki expands, take a look at the other features available in this plugin.
-Also feel free to type `/help foxguard` to see the full list of commands and `/foxguard help <command>` for help on a specific command.
+Also feel free to type 
+
+**`/foxguard help`** 
+
+to see the full list of commands and 
+
+**`/foxguard help <command>`** 
+
+for help on a specific command.
 
 Have fun!
