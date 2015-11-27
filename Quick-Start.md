@@ -6,9 +6,10 @@ This quickstart is meant at getting you familiar with the process of setting up 
 ## Overview
 
 In order to make all this work, you need to:
-1 Create a Region
-2 Create and configure a FlagSet
-3 Link the Region and FlagSet together.
+
+1. Create a Region.
+2. Create and configure a FlagSet.
+3. Link the Region and FlagSet together.
 
 If that doesn't make any sense, read on.
 
