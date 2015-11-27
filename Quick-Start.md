@@ -28,7 +28,7 @@ Once you have all your points in your state buffer and have made sure they are c
 
 Type `/foxguard create region <regionname> rectangular`
 
-This makes a new Region with a name you specify of type `rectangular`. It also places it in the current world.
+This makes a new Region with a name you specify (Names must be alphanumeric must not start with a number. They are also made lowercase automatically.) of type `rectangular`. It also places it in the current world.
 
 You can type `/foxguard list regions` to see the list of current regions. You should see a couple Global Regions highlighted in yellow along with the Region you just made.
 
@@ -45,7 +45,7 @@ We will be using the Simple FlagSet for this tutorial. It is a general purpose F
 
 There generally isn't any special preparation before creating a FlagSet, so go ahead and type `/foxguard create flagset <flagsetname> simple`
 
-This makes a new FlagSet of type `simple` with the name you specify. It also assigns it a priority of 0.
+This makes a new FlagSet of type `simple` with the name you specify. It also assigns it a priority of 0. FlagSets are not tied to any particular world. This makes them usable across several worlds.
 
 >Note on Priorities. When more than one FlagSet is notified of an event, they may not always give the same response. This is where priorities come in. A FlagSet of a higher priority ALWAYS overrides a FlagSet of a lower priority. If they are the same priority, a config option specifies which takes precedence. By default "DENY" has priority over "ALLOW." A FlagSet may, however, abstain from making a decision (Letting the event "passthrough"). If all the FlagSets at a priority level ignore the event and let it passthrough, then the lower FlagSets are queried. If all FlagSets passthrough. The Global FlagSet decides the result.
 
@@ -54,8 +54,46 @@ If you type `/foxguard list flagsets` you can check to make sure that it was suc
 Type `/foxguard detail flagset <flagsetname>` to get details on the flagset. You will also notice that your username will be on the owners list. By default, Events caused by owners will be allowed, events caused by members will passthrough, and events caused by everyone else will be denied. If you are both an owner and a member, the permissions from the owners group will be used.
 
 To add someone to the a group, type `/foxguard modify flagset <flagsetname> groups <owners | members> add [usernames]...`
+
 To remove someone, type `/foxguard modify flagset <flagsetname> groups <owners | members> remove [usernames]...`
 
 Now you've set up a FlagSet to control what should happen in your spawn area, but it still doesn't work yet.
 
 ## Linking Regions and FlagSets
+This is where most of magic happens. It should be pretty obvious now that Regions and FlagSets compliment each other. You may have also noticed the "Linked FlagSets" section when you typed `/foxguard detail region <regionname>`.
+
+Essentially, you link Regions to FlagSets to make them work.
+
+Regions can be linked to multiple FlagSets and multiple Regions can be linked to the same FlagSet. Here's a breakdown of how it all works together.
+
+When an event happens, it happens inside one or more Regions. These Regions are then used to make a list of all FlagSets that should be concerned about this event. It does this by looking at the linked FlagSets of every Region, ignoring any duplicates. It then goes through this list of FlagSets starting at the highest priority and working downward. The first priority level which evaluates to something other than `passthrough` determines the result of the event.
+
+So in order to protect our spawn area, we need to link the spawn Region to the flagset we made.
+
+There are two ways of doing this.
+
+#### The One-liner
+Type `/foxguard link <regionname> <flagsetname>`
+
+#### The Longer Way
+This method makes use of the state buffer.
+
+Type `/foxguard add region <regionname>`
+
+Type `/foxguard add flagset <flagsetname>`
+
+Type `/foxguard link`
+
+This method is useful because it allows you to link multiple Regions to multiple FlagSets all at once.
+For example if you have 3 FlagSets that you want to apply to 3 different Regions, you could just add all of them to the state buffer and use `/foxguard link` to link all of them at once.
+
+## Wrapping Up
+Go to your spawn area and test to make sure the protection works. Once you've done that, type `/foxguard save` to save your configuration. FoxGuard stores its configuration in the world folders under the "foxguard" directory. Each file is an H2 Database file, in case you want to look inside of them.
+
+## Going Beyond
+Yay! You have a working spawn protection!
+
+As this wiki expands, take a look at the other features available in this plugin.
+Also feel free to type `/help foxguard` to see the full list of commands and `/foxguard help <command>` for help on a specific command.
+
+Have fun!
