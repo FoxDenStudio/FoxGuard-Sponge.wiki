@@ -1,7 +1,15 @@
 Here are the commands in this plugin.
 
 ## Table of Contents
-1. [State](#foxguard-state)
+1. [About](#foxguard-about)
+2. [State](#foxguard-state)
+3. [Add](#foxguard-add)
+4. [Position](#foxguard-position)
+5. [Subtract](#foxguard-subtract)
+6. [Flush](#foxguard-flush)
+7. [List](#foxguard-list)
+8. [Detail](#foxguard-detail)
+9. [Create](#foxguard-create)
 
 ## /foxguard about
 **`/foxguard about`**
