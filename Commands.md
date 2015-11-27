@@ -1,16 +1,16 @@
 Here are the commands in this plugin.
 
-### About
+## /foxguard about
 **`/foxguard about`**
 
 Returns info about this plugin. If you find yourself in a position in which you cannot figure out this command, God help you.
 
-### State
+## /foxguard state
 **`/foxguard state`**
 
 Displays the current contents of your state buffer.
 
-### Add
+## /foxguard add
 **`/foxguard add <region [w:<worldname>] | flagset> <name>`**
 
 Adds a Region or FlagSet to your state buffer.
@@ -21,7 +21,7 @@ Adds a Region or FlagSet to your state buffer.
 
 `/foxguard add region w:DIM-1 rawr` - Adds Region "rawr" from world "DIM-1".
 
-### Position
+## /foxguard position
 **`/foxguard position [<x> <y> <z>]`** or
 
 **`/foxguard add position [<x> <y> <z>]`**
@@ -34,7 +34,7 @@ Adds a position to your state buffer. If no parameters are specified, then your 
 
 `/foxguard position ~ ~10 ~` - Adds a position 10 blocks above you.
 
-### Subtract
+## /foxguard subtract
 **`/foxguard subtract <region [w:<world>] | flagset | position> < <name> | <index> >`**
 
 Removes a Region, FlagSet, or position from your state buffer. Regions and FlagSets are removed by name or index, positions by index only. Indexes start at 1. The world flag is ignored if an index is specified.
@@ -47,7 +47,7 @@ Removes a Region, FlagSet, or position from your state buffer. Regions and FlagS
 
 `/foxguard subtract position 5` - Removes the fifth position in the state buffer from the buffer.
 
-### Flush
+## /foxguard flush
 **`/foxguard flush [regions] [flagsets] [positions]`**
 
 Clears your state buffer. If no parameters are specified, all parts are cleared. You can optionally specify which parts to clear or keep.
@@ -58,12 +58,12 @@ Clears your state buffer. If no parameters are specified, all parts are cleared.
 
 `/foxguard flush regions flagsets` - Clears out Regions and FlagSets.
 
-### List
+## /foxguard list
 **`/foxguard list <regions [w:<world>] | flagsets>`**
 
 Lists Regions or FlagSets on the server. If no world is specified, the Regions from all of the worlds are listed.
 
-### Detail
+## /foxguard detail
 **`/foxguard detail <region [w:<worldname>] | flagset> <name> [args...]`**
 
 Shows detailed information about a Region or FlagSet. World defaults to current world. This command can take optional arguments at the end, which are passed on to the Region or FlagSet. Some may use these arguments to filter or return specific information.
@@ -72,7 +72,7 @@ Shows detailed information about a Region or FlagSet. World defaults to current 
 
 `/foxguard detail region w:DIM-1 hi a few args` - Show detailed information about Region "hi" in world "DIM-1" with the query "a few args".
 
-### Create
+## /foxguard create
 **`/foxguard create <region [w:<world>] | flagset> <name> [priority] <type> [args...]`**
 
 Creates a new Region or FlagSet. Names must be alphanumeric (including underscores and dollar signs) and must not begin with a number. Underscores and dollar signs are allowed as a first character, but that is generally reserved for internal use. Type corresponds to the type of Region or FlagSet you want to create, and each type may take different parameters.
