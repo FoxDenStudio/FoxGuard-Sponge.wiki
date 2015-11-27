@@ -1,5 +1,8 @@
 Here are the commands in this plugin.
 
+## Table of Contents
+1. [State](#foxguard-state)
+
 ## /foxguard about
 **`/foxguard about`**
 
