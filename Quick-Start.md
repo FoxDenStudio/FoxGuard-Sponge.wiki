@@ -19,7 +19,11 @@ At this point, your state buffer should be empty, because you haven't put anythi
 
 **`/foxguard position`** 
 
-to add your current position to the state buffer. Now if you type `/foxguard state` again, you'll see that position on the list.
+to add your current position to the state buffer. Now if you type 
+
+**`/foxguard state`** 
+
+again, you'll see that position on the list.
 
 If you want to clear out your state buffer, just type 
 
