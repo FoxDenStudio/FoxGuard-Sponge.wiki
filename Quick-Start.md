@@ -3,9 +3,17 @@ Here is a simple way to make a spawn region that only you can modify.
 Note that this is one of the many ways that you can go about this task.
 This quickstart is meant at getting you familiar with the process of setting up protection for your world and server.
 
-However, before you can start, you need to familiarize yourself with something known as the state buffer.
+## Overview
+
+In order to make all this work, you need to:
+1. Create a Region
+2. Create and configure a FlagSet
+3. Link the Region and FlagSet together.
+
+If that doesn't make any sense, read on.
 
 ## The State Buffer
+Before you can start, you need to familiarize yourself with something known as the state buffer.
 The state buffer is a collection of data tied to each individual user that is used in several of the commands. You add things to the state buffer, which is then used in some commands. This data isn't permanent, and is lost between server restarts, disconnects, and commands. For example, when defining regions, many of the different types of Regions take one or more positions in order to define their boundaries. The Rectangular Region, for example, takes a list of positions and finds the rectangular area that contains all of those positions. The simpler Regions all tend to have this behavior.
 
 To check the contents of your state buffer, use 
