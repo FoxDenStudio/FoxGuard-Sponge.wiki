@@ -86,4 +86,8 @@ Shows detailed information about a Region or FlagSet. World defaults to current 
 ## /foxguard create
 **`/foxguard create <region [w:<world>] | flagset> <name> [priority] <type> [args...]`**
 
-Creates a new Region or FlagSet. Names must be alphanumeric (including underscores and dollar signs) and must not begin with a number. Underscores and dollar signs are allowed as a first character, but that is generally reserved for internal use. Type corresponds to the type of Region or FlagSet you want to create, and each type may take different parameters.
+Creates a new Region or FlagSet. Names must be alphanumeric (including underscores and dollar signs) and must not begin with a number. Underscores and dollar signs are allowed as a first character, but that is generally reserved for internal use. Type corresponds to the type of Region or FlagSet you want to create, and each type may take different parameters. Your state buffer is also used in the creation of Regions and FlagSets. Regions often take position lists in their construction, and some Objects can be constructed from other objects. Refer to the documentation of the type of object you are creating for more information.
+
+`/foxguard create region w:DIM1 hello rectangular -20 -20 20 20` - Creates a Rectangular Region of name "hello" in world "DIM1" and passes on the arguments "-20 -20 20 20" to it.
+
+`/foxguard create flagset heythere 5 simple` - Creates a Simple FlagSet of name "heythere" with priority 5.
