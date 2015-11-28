@@ -14,7 +14,7 @@ Here are the commands in this plugin.
 ## /foxguard about
 **`/foxguard about`**
 
-Returns info about this plugin. If you find yourself in a position in which you cannot figure out this command, God help you.
+Returns info about this plugin. If you cannot figure out this command and the laws of physics no longer apply in the future, God help you.
 
 ## /foxguard state
 **`/foxguard state`**
