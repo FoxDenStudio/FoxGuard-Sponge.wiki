@@ -78,9 +78,9 @@ You can also type
 to see detailed information on a certain region. Go ahead and try it on the Region you just made. If the output looks good, then it's time to move onto the next step!
 
 ## Making a Handler
-Now that we have made a Region, we need to control what happens in the Region. As pointed out earlier, Regions do nothing to actually control the areas that they describe. To do that, we use Handlers. Handlers are a collection of rules that are generally unconcerned with where they actually happen. (Some specialized Handlers can be location sensitive, but we won't be using them in this tutorial.) In other words, Handlers, similar to Regions, cannot function on their own.
+Now that we have made a Region, we need to control what happens in the Region. As pointed out earlier, Regions do nothing to actually control the areas that they describe. To do that, we use Handlers. Handlers are objects that respond in some way to events without being concerned as to where they actually happen. (Some specialized Handlers can be location sensitive, but we won't be using them in this tutorial.) The Handler we will be using in this tutorial will cancel or allow an event. In other words, Handlers, similar to Regions, cannot function on their own.
 
-When Handlers handle events, they can `allow`, `deny`, or `passthrough`. This will be explained a little bit more later.
+When Handlers handle events, they can respond with either `allow`, `deny`, or `passthrough`. This will be explained a little bit more later.
 
 We will be using the Simple Handler for this tutorial. It is a general purpose Handler and good for many things.
 
