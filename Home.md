@@ -4,5 +4,6 @@ Here you will find documentation and how-tos for this plugin.
 [Sponge Forum Post](https://forums.spongepowered.org/t/world-protection-foxguard-the-flexible-world-protection-solution/9952)
 
 ## Quick Navigation
-- [Quickstart](./Quick-Start)
+- [Quickstart](./Quickstart)
 - [Commands](./Commands)
+- [FoxGuard Objects](./FoxGuard-Objects)
