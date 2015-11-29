@@ -11,4 +11,5 @@ This is how Rectangular Regions are made.
 Rectangular Regions cannot currently be modified.
 
 ## Notes
-It is possible to use a Rectangular Region to cover a single block column. Just use only one point.
+- Only the X and Z values are used to calculate the bounds. The Y value is just ignored.
+- It is possible to use a Rectangular Region to cover a single block column. Just use only one point.
