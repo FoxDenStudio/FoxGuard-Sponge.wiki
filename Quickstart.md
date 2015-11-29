@@ -35,7 +35,7 @@ If you want to clear out your state buffer, just type
 
 **`/foxguard flush`**
 
-You can type 
+Remember, you can type 
 
 **`/foxguard state`** 
 
