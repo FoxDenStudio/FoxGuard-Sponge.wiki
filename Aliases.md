@@ -1,4 +1,4 @@
-Here is a list of commands and frequent keywords that have aliases.
+Here is a list of commands and frequent keywords that have aliases. Words in parenthesis are for context.
 
 All aliases are case-insensitive.
 
