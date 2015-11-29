@@ -7,4 +7,5 @@ Here you will find documentation and how-tos for this plugin.
 - [Quickstart](./Quickstart)
 - [Commands](./Commands)
 - [Flags](./Flags)
+- [Aliases](./Aliases)
 - [FoxGuard Objects](./FoxGuard-Objects)
