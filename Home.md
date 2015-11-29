@@ -6,4 +6,5 @@ Here you will find documentation and how-tos for this plugin.
 ## Quick Navigation
 - [Quickstart](./Quickstart)
 - [Commands](./Commands)
+- [Flags](./Flags)
 - [FoxGuard Objects](./FoxGuard-Objects)
