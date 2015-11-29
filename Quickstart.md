@@ -43,7 +43,7 @@ at any time to check your state buffer to make sure that everything is in order.
 ## Making a Region
 A Region in FoxGuard is just an area. Any point in a world will either be inside or outside a Region. Regions are only responsible for defining areas of effect, and are not actually responsible for protecting the areas they define. We will start by making a rectangular region around our spawn area. A Rectangular Region is a two-dimensional Region that extends vertically all the way to the top and bottom of the world. It tends to be a very simple and effective Region for use in spawn areas.
 
-Go ahead and add two points: One at each corner of your spawn area. Alternatively, you move around the perimeter of the spawn area and keep adding points. Just remember that the resulting Rectangular Region will contain ALL of those points.
+Go ahead and add two points: One at each corner of your spawn area. Alternatively, you can move around the perimeter of your spawn area and keep adding points. Just remember that the resulting Rectangular Region will contain ALL of those points.
 
 If you accidentally add a point you didn't mean to, you can remove it. Type 
 
