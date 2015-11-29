@@ -61,7 +61,7 @@ Type
 
 **`/foxguard create region <regionname> rectangular`**
 
-This makes a new Region with a name you specify (Names must be alphanumeric must not start with a number. They are also made lowercase automatically.) of type `rectangular`. It also places it in the current world.
+This makes a new Region with a name you specify (Names must be alphanumeric and they must not start with a number. They are also made lowercase automatically.) of type `rectangular`. It also places it in the current world.
 
 You can type 
 
