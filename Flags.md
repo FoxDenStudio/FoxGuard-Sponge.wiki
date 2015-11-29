@@ -14,4 +14,4 @@ Note that when these flags are displayed, they may be stylized a little bit diff
 |spawnmobhostile|Fired when a hostile mob spawns|
 |spawnmobpassive|Fired when a neutral mob spawns|
 
-Entries with a * exist in code, but are not actually triggered yet. As such, disabling them will have no effect yet.
+Entries with a * exist in code, but are not actually triggered yet. As such, disabling them will have no effect yet. They will however, be implemented soon.
