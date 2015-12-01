@@ -10,6 +10,7 @@ Here are the commands in this plugin.
 7. [List](#foxguard-list)
 8. [Detail](#foxguard-detail)
 9. [Create](#foxguard-create)
+10. [Delete](#foxguard-delete)
 
 ## /foxguard about
 **`/foxguard about`**
@@ -91,3 +92,13 @@ Creates a new Region or Handler. Names must be alphanumeric (including underscor
 `/foxguard create region w:DIM1 hello rectangular -20 -20 20 20` - Creates a Rectangular Region of name "hello" in world "DIM1" and passes on the arguments "-20 -20 20 20" to it.
 
 `/foxguard create handler heythere 5 simple` - Creates a Simple Handler of name "heythere" with priority 5.
+
+## /foxguard delete
+**`/foxguard delete <region [w:<world>] | handler> <name>`**
+
+Deletes a Region or Handler. Cannot be undone. Globals cannot be deleted.
+
+## /foxguard modify
+**`/foxguard modify <region [w:<world>] | handler> <name> [arguments...]`**
+
+Modifies a Region or Handler. Refer to documentation of individual [objects](./FoxGuard-Objects) for what arguments they take, if any. Some objects cannot be modified.
