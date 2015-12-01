@@ -104,4 +104,4 @@ Deletes a Region or Handler. Cannot be undone. Globals cannot be deleted.
 Modifies a Region or Handler. Refer to documentation of individual [objects](./FoxGuard-Objects) for what arguments they take, if any. Some objects cannot be modified.
 
 ## /foxguard enable/disable
-**`/foxguard <enable | disable> <region [w:<world>] | handler> 
+**`/foxguard <enable | disable> [region [w:<world>] | handler]`**
