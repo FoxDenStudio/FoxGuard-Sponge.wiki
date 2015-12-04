@@ -106,4 +106,4 @@ Modifies a Region or Handler. Refer to documentation of individual [objects](./F
 ## /foxguard enable/disable
 **`/foxguard <enable | disable> [region [--w:<world>] | handler] [names]...`**
 
-Enables and disables regions and handlers. Disabled objects behave as if they didn't exist, but keep all their settings as normal.
+Enables and disables regions and handlers. Disabled objects behave as if they didn't exist, but keep all their settings as normal. Applies to objects in the state buffer as well. If a category isn't specified, both regions and handlers in the state buffer will be disabled. If a category is specified, you can optionally add names of objects in addition to those already in the state buffer.
