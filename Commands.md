@@ -98,7 +98,7 @@ Creates a new Region or Handler. Names must be alphanumeric (including underscor
 ## /foxguard delete
 **`/foxguard delete <region [--w:<world>] | handler> <name>`**
 
-Deletes a Region or Handler. Cannot be undone. Globals cannot be deleted.
+Deletes a Region or Handler. Cannot be undone. Globals cannot be deleted. It is recommended that you disable objects instead of deleting them unless you made a mistake.
 
 ## /foxguard modify
 **`/foxguard modify <region [--w:<world>] | handler> <name> [arguments...]`**
