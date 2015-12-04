@@ -108,4 +108,19 @@ Modifies a Region or Handler. Refer to documentation of individual [objects](./F
 ## /foxguard enable/disable
 **`/foxguard <enable | disable> [region [--w:<world>] | handler] [names]...`**
 
-Enables and disables regions and handlers. Disabled objects behave as if they didn't exist, but keep all their settings as normal. Applies to objects in the state buffer as well. If a category isn't specified, both regions and handlers in the state buffer will be disabled. If a category is specified, you can optionally add names of objects in addition to those already in the state buffer.
+Enables and disables Regions and Handlers. Disabled objects behave as if they didn't exist, but keep all their settings as normal. Applies to objects in the state buffer as well. If a category isn't specified, both Regions and Handlers in the state buffer will be disabled. If a category is specified, you can optionally add names of objects in addition to those already in the state buffer.
+
+## /foxguard link
+**`/foxguard link [ [--w:<worldname>] <region name> <handler name> ]`**
+
+Links Regions and Handlers together. If no parameters are specified, all Regions in your state buffer are linked to all Handlers in your state buffer. Optionally a Region and Handler can be specified for a single link. State buffer objects are then ignored.
+
+## /foxguard unlink
+**`/foxguard unlink [FULL | ALL]`**
+
+Unlinks Regions and Handlers from each other. If no parameters are specified, the Regions in your state buffer are unlinked from the Handlers in your state buffer. If "FULL" (case sensitive) is specified, every Region and Handler in your state buffer is completely unlinked, with the exception of the Global Regions from the Global Handlers. If "ALL" (case sensitive) is specified, then all Regions and Handlers are unlinked, again with the exception of the Global Regions from the Global Handlers.
+
+## /foxguard save
+**`/foxguard save`**
+
+Manually saves FoxGuard objects to database files. Files automatically save when the server is shutdown. You should use this frequently to make sure you don't lose anything.
