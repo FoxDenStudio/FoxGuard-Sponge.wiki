@@ -13,6 +13,9 @@ Here are the commands in this plugin.
 10. [Delete](#foxguard-delete)
 11. [Modify](#foxguard-modify)
 12. [Enable/Disable](#foxguard-enabledisable)
+13. [Link](#foxguard-link)
+14. [Unlink](#foxguard-unlink)
+15. [Save](#foxguard-save)
 
 ## /foxguard about
 **`/foxguard about`**
