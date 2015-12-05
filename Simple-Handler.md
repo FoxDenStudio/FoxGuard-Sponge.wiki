@@ -2,6 +2,12 @@ The Simple Handler is a standalone handler for protection zones. It is a good st
 It has its own owners and members list, and allows you to specify separate flags for them, as well as non-members.
 It also has some basic passive event resolution.
 
+Simple Handler has a click-to-edit interface. Use
+
+`/foxguard detail handler <your simple handler name>`
+
+And hover over the colored text to see what you can do. Some buttons run commands immediately. Others suggest commands and ask you to fill out the last parameter. Still others will suggest a command that is ready to be ran, but still needs confirmation.
+
 ## Creation
 Simple Handlers don't use parameters for their creation.
 
