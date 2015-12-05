@@ -8,6 +8,12 @@ Simple Handlers don't use parameters for their creation.
 ## Modification
 Simple Handlers have three modification commands. 
 
+Format:
+
+`/foxguard modify handler <handlername> <arguments...>` where arguments is as below. For example:
+
+`/foxguard modify handler myhandler group member add myfriendusername myotherfriend`
+
 ### Group
 **`group <owner | member> <add | remove | set> [playernames]...`**
 
