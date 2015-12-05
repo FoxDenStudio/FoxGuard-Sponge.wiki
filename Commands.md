@@ -32,11 +32,11 @@ Displays the current contents of your state buffer.
 
 Adds a Region or Handler to your state buffer.
 
-`/foxguard add region hello` - Adds Region "hello" from current world.
+`/foxguard add region hello` - Adds Region `hello` from current world.
 
-`/foxguard add handler hi` - Adds handler "hi".
+`/foxguard add handler hi` - Adds handler `hi`.
 
-`/foxguard add region --w:DIM-1 rawr` - Adds Region "rawr" from world "DIM-1".
+`/foxguard add region --w:DIM-1 rawr` - Adds Region `rawr` from world `DIM-1`.
 
 ## /foxguard position
 **`/foxguard position [<x> <y> <z>]`** or
@@ -56,9 +56,9 @@ Adds a position to your state buffer. If no parameters are specified, then your 
 
 Removes a Region, Handler, or position from your state buffer. Regions and Handlers are removed by name or index, positions by index only. Indexes start at 1. The world flag is ignored if an index is specified.
 
-`/foxguard subtract region hello` - Removes the Region in current world of name "hello" from the state buffer.
+`/foxguard subtract region hello` - Removes the Region in current world of name `hello` from the state buffer.
 
-`/foxguard subtract region --w:DIM-1 hellotoo` - Removes the Region in world "DIM-1" of name "hellotoo" from the state buffer.
+`/foxguard subtract region --w:DIM-1 hellotoo` - Removes the Region in world `DIM-1` of name `hellotoo` from the state buffer.
 
 `/foxguard subtract handler 2` - Removes the second Handler in the state buffer from the buffer.
 
@@ -85,18 +85,18 @@ Lists Regions or Handlers on the server. If no world is specified, the Regions f
 
 Shows detailed information about a Region or Handler. World defaults to current world. This command can take optional arguments at the end, which are passed on to the Region or Handler. Some may use these arguments to filter or return specific information.
 
-`/foxguard detail handler hello` - Show detailed information about Handler "hello".
+`/foxguard detail handler hello` - Show detailed information about Handler `hello`.
 
-`/foxguard detail region --w:DIM-1 hi a few args` - Show detailed information about Region "hi" in world "DIM-1" with the query "a few args".
+`/foxguard detail region --w:DIM-1 hi a few args` - Show detailed information about Region `hi` in world "DIM-1" with the query `a few args`.
 
 ## /foxguard create
 **`/foxguard create <region [--w:<world>] | handler> <name> [--priority:<num>] <type> [args...]`**
 
 Creates a new Region or Handler. Names must be alphanumeric (including underscores and dollar signs) and must not begin with a number. Underscores and dollar signs are allowed as a first character, but that is generally reserved for internal use. Type corresponds to the type of Region or Handler you want to create, and each type may take different parameters. Your state buffer is also used in the creation of Regions and Handlers. Regions often take position lists in their construction, and some Objects can be constructed from other objects. Refer to the documentation of the type of object you are creating for more information.
 
-`/foxguard create region --w:DIM1 hello rectangular -20 -20 20 20` - Creates a Rectangular Region of name "hello" in world "DIM1" and passes on the arguments "-20 -20 20 20" to it.
+`/foxguard create region --w:DIM1 hello rectangular -20 -20 20 20` - Creates a Rectangular Region of name `hello` in world "DIM1" and passes on the arguments `-20 -20 20 20` to it.
 
-`/foxguard create handler heythere 5 simple` - Creates a Simple Handler of name "heythere" with priority 5.
+`/foxguard create handler heythere 5 simple` - Creates a Simple Handler of name `heythere` with priority 5.
 
 ## /foxguard delete
 **`/foxguard delete <region [--w:<world>] | handler> <name>`**
@@ -117,6 +117,12 @@ Enables and disables Regions and Handlers. Disabled objects behave as if they di
 **`/foxguard link [ [--w:<worldname>] <region name> <handler name> ]`**
 
 Links Regions and Handlers together. If no parameters are specified, all Regions in your state buffer are linked to all Handlers in your state buffer. Optionally a Region and Handler can be specified for a single link. State buffer objects are then ignored.
+
+`/foxguard link` - links the objects in your state buffer.
+
+`/foxguard link hello hi` - links the region `hello` to handler `hi`.
+
+`/foxguard link --:world saveme fromthenether` - links the region `saveme` from the world `world` (overworld) to the handler `fromthenether`.
 
 ## /foxguard unlink
 **`/foxguard unlink [FULL | ALL]`**
