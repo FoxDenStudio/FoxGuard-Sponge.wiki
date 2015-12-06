@@ -12,7 +12,7 @@ And hover over the colored text to see what you can do. Some buttons run command
 Simple Handlers don't use parameters for their creation.
 
 ## Modification
-Simple Handlers have three modification commands. 
+Simple Handlers have three [modification](./Commands#foxguard-modify) commands. 
 
 Format:
 
