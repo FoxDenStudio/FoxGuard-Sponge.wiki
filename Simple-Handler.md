@@ -1,5 +1,5 @@
 The Simple Handler is a standalone handler for protection zones. It is a good starting point for most configurations.
-It has its own owners and members list, and allows you to specify separate flags for them, as well as non-members.
+It has its own owners and members list, and allows you to specify separate [flags](./Flags) for them, as well as non-members.
 It also has some basic passive event resolution.
 
 Simple Handler has a click-to-edit interface. Use
@@ -28,7 +28,7 @@ Modifies the owner and member lists.
 ### Set
 **`set <owner | member | default> <flagname> <allow | deny | passthrough>`**
 
-Sets a flag for a specific group.
+Sets a [flag](./Flags) for a specific group.
 
 ### Passive
 **`passive <allow | deny | passthrough | owner | member | default>`**
