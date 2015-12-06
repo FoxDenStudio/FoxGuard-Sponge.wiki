@@ -9,6 +9,9 @@ Simple Handler has a click-to-edit interface. Use
 And hover over the colored text to see what you can do. Some buttons run commands immediately. Others suggest commands and ask you to fill out the last parameter. Still others will suggest a command that is ready to be ran, but still needs confirmation.
 
 ## Creation
+
+`/foxguard create handler <handler name> simple`
+
 Simple Handlers don't use parameters for their creation.
 
 ## Modification
