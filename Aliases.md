@@ -13,6 +13,8 @@ All aliases are case-insensitive.
 |modify|mod, change, edit, update|
 |link|connect, attach|
 |unlink|disconnect, detach|
+|enable|activate, engage, on|
+|disable|deactivate, disengage, off|
 |list|ls|
 |detail|det, show|
 |state|current, cur|
@@ -26,6 +28,7 @@ All aliases are case-insensitive.
 ## Keywords
 |Keyword|Aliases|
 |--:|:--|
+|world|w, dimension, d|
 |regions|region, reg, r|
 |handlers|handler, handles, handle, hands, hand, h|
 |positions|position, points, point, locations, location, pos, loc, locs, p|
@@ -37,3 +40,4 @@ All aliases are case-insensitive.
 |true|t, allow, a|
 |false|f, deny, d|
 |passthrough|pass, p, undefined, undef, un, u|
+|clear|erase, reset, remove, default, original|
