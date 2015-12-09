@@ -16,6 +16,7 @@ Flags can also have parents. When an event fires, handlers check to see if the f
 |entityattack|entityclick|Fired when a player left clicks an entity|
 |entityinteract|entityclick|Fired when a player right clicks an entity|
 |fluids|block|Fired from any fluid events|
+|playerattack|entityattack|Fired when a player left clicks another player (This does not include all PVP!)|
 |spawnmob||Fired when a mob spawns|
 |spawnmobhostile|spawnmob|Fired when a hostile mob spawns|
 |spawnmobpassive|spawnmob|Fired when a neutral mob spawns|
