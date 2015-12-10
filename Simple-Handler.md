@@ -4,7 +4,7 @@ It also has some basic passive event resolution.
 
 Simple Handler has a click-to-edit interface. Use
 
-`/foxguard detail handler <your simple handler name>`
+`/foxguard detail handler <name>`
 
 And hover over the colored text to see what you can do. Some buttons run commands immediately. Others suggest commands and ask you to fill out the last parameter. Still others will suggest a command that is ready to be ran, but still needs confirmation.
 
