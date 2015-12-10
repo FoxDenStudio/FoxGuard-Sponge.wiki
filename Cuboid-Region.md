@@ -1,6 +1,8 @@
 The Cuboid Region is a three dimensional Region in the shape of a rectangular prism, or cuboid.
 
 ## Creation
+`/foxguard create region <name> cuboid [<x> <y> <z>]...`
+
 This is how Cuboid Regions are made.
 
 1. All the positions in the state buffer are copied to a list.
