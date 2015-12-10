@@ -11,7 +11,7 @@ Where:
 - `flagname` is the name of the flag being tested for.
 - `allow/deny` is whether to allow or deny the flag.
 
-The allow permission is checked before the deny permission, for ease of use sake. that way just giving them the flag as a permission allows that flag, if the permissions manager allows child permission inheritance. Basically `foxguard.flags.name.flag.allow` = `foxguard.flags.name.flag`.
+The `allow` permission is checked before the `deny` permission, for ease of use sake. that way just giving them the flag as a permission allows that flag, if the permissions manager supports child permission inheritance. Basically `foxguard.flags.name.flag.allow` = `foxguard.flags.name.flag`.
 
 So if the Permission Handler was called "perm" and a player punched a cow, the Handler would first check if they had the permission `foxguard.flags.perm.entityattack.allow`. If they have it, the Handler returns `allow`, otherwise the Permission Handler next checks if they have the `deny` permission. If they have it, the Handler returns `deny`. If they have neither, it then repeats the last two steps using the parent flag (`entityclick`), recursing up the hierarchy. If they don't have ANY permissions, the Permission Handler returns `passthrough`
 
