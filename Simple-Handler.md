@@ -24,17 +24,18 @@ Format:
 `/foxguard modify handler myhandler group member add myfriendusername myotherfriend`
 
 ### Group
-**`group <owner | member> <add | remove | set> [playernames]...`**
+`group <owner | member> <add | remove | set> [playernames]...`
 
 Modifies the owner and member lists.
 
 ### Set
-**`set <owner | member | default> <flagname> <allow | deny | passthrough>`**
+`set <owner | member | default> <flagname> <allow | deny | passthrough>`
 
 Sets a [flag](./Flags) for a specific group.
 
 ### Passive
-**`passive <allow | deny | passthrough | owner | member | default>`**
+`passive <allow | deny | passthrough | owner | member | default>`
+
 Controls how events not caused by players are handled. The latter 3 options tell the Simple Handler to handle the event as if it was caused by a player from that group. For example, if it was set to "member", and snow formed on the ground, the Simple Handler would treat the snow formation as if a member had placed it.
 
 ## Notes
