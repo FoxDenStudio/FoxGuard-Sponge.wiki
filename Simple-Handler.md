@@ -10,7 +10,7 @@ And hover over the colored text to see what you can do. Some buttons run command
 
 ## Creation
 
-`/foxguard create handler <handler name> simple`
+`/foxguard create handler <name> simple`
 
 Simple Handlers don't use parameters for their creation.
 
