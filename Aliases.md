@@ -6,7 +6,7 @@ All aliases are case-insensitive.
 |Command|Aliases|
 |--:|:--|
 |foxguard|fguard, foxg, fg|
-|handlers|handler, handles, handle, hands, hand, h|
+|handlers|handler, handles, handle, hands, hand, hn, h|
 |priority|prio, level, rank|
 |create|construct, new, define, make, mk|
 |delete|del, remove, rem, rm, destroy|
@@ -29,8 +29,8 @@ All aliases are case-insensitive.
 |Keyword|Aliases|
 |--:|:--|
 |world|w, dimension, d|
-|regions|region, reg, r|
-|handlers|handler, handles, handle, hands, hand, h|
+|regions|region, reg, rn, r|
+|handlers|handler, handles, handle, hands, hand, hn, h|
 |positions|position, points, point, locations, location, pos, loc, locs, p|
 |(group) owners|owner, masters, master, creators, creator, admins, admin, administrators, administrator, mods, mod|
 |(group) members|member, users, user, players, player|
