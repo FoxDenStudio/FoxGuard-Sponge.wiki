@@ -8,4 +8,4 @@ Here is a listing of various objects in FoxGuard as well as links to their respe
 ### Handlers
 - [Simple](./Simple-Handler)
 - Passive
-- Permission
+- [Permission](./Permission-Handler)
