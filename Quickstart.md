@@ -15,7 +15,7 @@ If that doesn't make any sense, read on.
 
 ## The State Buffer
 Before you can start, you need to familiarize yourself with something known as the state buffer.
-The state buffer is a collection of data tied to each individual user that is used in several of the commands. You add things to the state buffer, which is then used in some commands. This data isn't permanent, and is lost between server restarts, disconnects, and commands. For example, when defining regions, many of the different types of Regions take one or more positions in order to define their boundaries. The Rectangular Region, for example, takes a list of positions and finds the rectangular area that contains all of those positions. The simpler Regions all tend to have this behavior.
+The state buffer is a collection of data tied to each individual user that is used in several of the commands. You add things to the state buffer, which is then used in some commands. This data isn't permanent, and is lost between server restarts and commands that use its contents. For example, when defining regions, many of the different types of Regions take one or more positions in order to define their boundaries. The Rectangular Region, for example, takes a list of positions and finds the rectangular area that contains all of those positions. The simpler Regions all tend to have this behavior.
 
 To check the contents of your state buffer, use 
 
