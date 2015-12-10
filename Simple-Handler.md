@@ -19,7 +19,7 @@ Simple Handlers have three [modification](./Commands#foxguard-modify) commands.
 
 Format:
 
-`/foxguard modify handler <handlername> <arguments...>` where arguments is as below. For example:
+`/foxguard modify handler <name> <arguments...>` where arguments is as below. For example:
 
 `/foxguard modify handler myhandler group member add myfriendusername myotherfriend`
 
