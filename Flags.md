@@ -5,19 +5,20 @@ Flags can also have parents. When an event fires, handlers check to see if the f
 
 |Identifier|Parent|Description|
 |--:|:--|:--|
-|block||Fired for block events|
+|all|*parentless*|Fired for all events. Parent of all other flags.|
+|block|all|Fired for block events|
 |blockplace|block|Fired when a block is placed in the world|
 |blockbreak|block|Fired when a block is broken in the world|
 |blockmodify|block|Fired when a block changes|
 |blockclick|block|Fired when a player clicks a block|
 |blockattack|blockclick|Fired when a player left clicks a block|
 |blockinteract|blockclick|Fired when a player right clicks a block|
-|entityclick||Fired when a player clicks an entity|
+|entityclick|all|Fired when a player clicks an entity|
 |entityattack|entityclick|Fired when a player left clicks an entity|
 |entityinteract|entityclick|Fired when a player right clicks an entity|
 |fluids|block|Fired from any fluid events|
 |playerattack|entityattack|Fired when a player left clicks another player (This does not include all PVP!)|
-|spawnmob||Fired when a mob spawns|
+|spawnmob|all|Fired when a mob spawns|
 |spawnmobhostile|spawnmob|Fired when a hostile mob spawns|
 |spawnmobpassive|spawnmob|Fired when a neutral mob spawns|
 
