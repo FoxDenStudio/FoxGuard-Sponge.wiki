@@ -1,7 +1,7 @@
 FoxGuard has a list of flags associated with events. Here is a list, along with their identifiers.
 Note that when these flags are displayed, they may be stylized a little bit differently than the identifier. However, always use the identifier in commands.
 
-Flags can also have parents. When an event fires, handlers check to see if the flag is defined. If it is not, they then check if their parent is defined, and this continues until a defined flag is found or until the top of the hierarchy is reached. This allows the setting of groups of flags at once.
+Flags can also have parents. When an event fires, handlers check to see if the flag is defined. If it is not, they then check if their parent is defined, and this continues until a defined flag is found or until the top of the hierarchy is reached. This allows the setting of groups of flags at once. If a flag and its parent are both defined, the child flag takes priority. This way you can disable an entire family of events, but then leave one specific type enabled.
 
 |Identifier|Parent|Description|
 |--:|:--|:--|
