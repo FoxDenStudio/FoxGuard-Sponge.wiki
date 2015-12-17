@@ -7,21 +7,23 @@ Flags finally have default behavior. This is used when the flag completely passe
 
 |Identifier|Parent|Default|Description|
 |--:|:--|:--|:--|
-|root|*none*|*n/a*|Fired for all events. Parent of all other flags.|
-|block|root|true|Fired for block events|
+|-root|*none*|*n/a*|Fired for all events. Parent of all other flags.|
+|-block|root|true|Fired for block events|
 |blockplace|block|true|Fired when a block is placed in the world|
 |blockbreak|block|true|Fired when a block is broken in the world|
 |blockmodify|block|true|Fired when a block changes|
-|blockclick|block|true|Fired when a player clicks a block|
+|-blockclick|block|true|Fired when a player clicks a block|
 |blockattack|blockclick|true|Fired when a player left clicks a block|
 |blockinteract|blockclick|true|Fired when a player right clicks a block|
-|entityclick|root|true|Fired when a player clicks an entity|
+|-entityclick|root|true|Fired when a player clicks an entity|
 |entityattack|entityclick|true|Fired when a player left clicks an entity|
 |entityinteract|entityclick|true|Fired when a player right clicks an entity|
 |*fluids|block|true|Fired from any fluid events|
 |playerattack|entityattack|true|Fired when a player left clicks another player (This does not include all PVP!)|
-|spawnmob|root|true|Fired when a mob spawns|
+|-spawnmob|root|true|Fired when a mob spawns|
 |spawnmobhostile|spawnmob|true|Fired when a hostile mob spawns|
 |spawnmobpassive|spawnmob|true|Fired when a neutral mob spawns|
 
 Entries with a * exist in code, but are not actually triggered. As such, disabling them will have no effect yet. They will, however, be implemented soon.
+
+Entries with a - are just parents of flags, and they themselves are not fired.
