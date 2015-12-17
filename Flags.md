@@ -7,7 +7,7 @@ Flags finally have default behavior. This is used when the flag completely passe
 
 |Identifier|Parent|Default|Description|
 |--:|:--|:--|:--|
-|root|*parentless*|*n/a*|Fired for all events. Parent of all other flags.|
+|root|*none*|*n/a*|Fired for all events. Parent of all other flags.|
 |block|root|true|Fired for block events|
 |blockplace|block|true|Fired when a block is placed in the world|
 |blockbreak|block|true|Fired when a block is broken in the world|
