@@ -3,23 +3,25 @@ Note that when these flags are displayed, they may be stylized a little bit diff
 
 Flags can also have parents. When an event fires, handlers check to see if the flag is defined. If it is not, they then check if their parent is defined, and this continues until a defined flag is found or until the top of the hierarchy is reached. This allows the setting of groups of flags at once. If a flag and its parent are both defined, the child flag takes priority. This way you can disable an entire family of events, but then leave one specific type enabled.
 
-|Identifier|Parent|Description|
-|--:|:--|:--|
-|root|*parentless*|Fired for all events. Parent of all other flags.|
-|block|root|Fired for block events|
-|blockplace|block|Fired when a block is placed in the world|
-|blockbreak|block|Fired when a block is broken in the world|
-|blockmodify|block|Fired when a block changes|
-|blockclick|block|Fired when a player clicks a block|
-|blockattack|blockclick|Fired when a player left clicks a block|
-|blockinteract|blockclick|Fired when a player right clicks a block|
-|entityclick|root|Fired when a player clicks an entity|
-|entityattack|entityclick|Fired when a player left clicks an entity|
-|entityinteract|entityclick|Fired when a player right clicks an entity|
-|fluids|block|Fired from any fluid events|
-|playerattack|entityattack|Fired when a player left clicks another player (This does not include all PVP!)|
-|spawnmob|root|Fired when a mob spawns|
-|spawnmobhostile|spawnmob|Fired when a hostile mob spawns|
-|spawnmobpassive|spawnmob|Fired when a neutral mob spawns|
+Flags finally have default behavior. This is used when the flag completely passes through all handlers. Note that the default of the specific flag is used, and not any of its parents'. It is generally allow if the flag is used to deny an action, and it is generally deny if the flag is used to give a kind of buff.
+
+|Identifier|Parent|Default|Description|
+|--:|:--|:--|:--|
+|root|*parentless*|*n/a*|Fired for all events. Parent of all other flags.|
+|block|root|true|Fired for block events|
+|blockplace|block|true|Fired when a block is placed in the world|
+|blockbreak|block|true|Fired when a block is broken in the world|
+|blockmodify|block|true|Fired when a block changes|
+|blockclick|block|true|Fired when a player clicks a block|
+|blockattack|blockclick|true|Fired when a player left clicks a block|
+|blockinteract|blockclick|true|Fired when a player right clicks a block|
+|entityclick|root|true|Fired when a player clicks an entity|
+|entityattack|entityclick|true|Fired when a player left clicks an entity|
+|entityinteract|entityclick|true|Fired when a player right clicks an entity|
+|*fluids|block|true|Fired from any fluid events|
+|playerattack|entityattack|true|Fired when a player left clicks another player (This does not include all PVP!)|
+|spawnmob|root|true|Fired when a mob spawns|
+|spawnmobhostile|spawnmob|true|Fired when a hostile mob spawns|
+|spawnmobpassive|spawnmob|true|Fired when a neutral mob spawns|
 
 Entries with a * exist in code, but are not actually triggered. As such, disabling them will have no effect yet. They will, however, be implemented soon.
