@@ -1,5 +1,5 @@
 The Simple Handler is a standalone handler for protection zones. It is a good starting point for most configurations.
-It has its own owners and members list, and allows you to specify separate [flags](./Flags) for them, as well as non-members.
+It has its own owners and members list, and allows you to specify separate [flags](./Flags) for them, as well as non-members. All three groups passthrough by default.
 It also has some basic passive event resolution.
 
 Simple Handler has a click-to-edit interface. Use
