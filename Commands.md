@@ -11,14 +11,15 @@ The first six commands are actually from FoxCore, but are currently only used in
 5.  [Subtract](#foxguard-subtract)
 6.  [Flush](#foxguard-flush)
 7.  [List](#foxguard-list)
-8.  [Detail](#foxguard-detail)
-9.  [Create](#foxguard-create)
-10. [Delete](#foxguard-delete)
-11. [Modify](#foxguard-modify)
-12. [Enable/Disable](#foxguard-enabledisable)
-13. [Link](#foxguard-link)
-14. [Unlink](#foxguard-unlink)
-15. [Save](#foxguard-save)
+8.  [Here](#foxguard-here)
+9.  [Detail](#foxguard-detail)
+10.  [Create](#foxguard-create)
+11. [Delete](#foxguard-delete)
+12. [Modify](#foxguard-modify)
+13. [Enable/Disable](#foxguard-enabledisable)
+14. [Link](#foxguard-link)
+15. [Unlink](#foxguard-unlink)
+16. [Save](#foxguard-save)
 
 ## /foxguard about
 **`/foxguard about`**
@@ -82,6 +83,22 @@ Clears your state buffer. If no parameters are specified, all parts are cleared.
 **`/foxguard list <regions [--w:<world>] | handlers>`**
 
 Lists Regions or Handlers on the server. If no world is specified, the Regions from all of the worlds are listed.
+
+## /foxguard here
+**`/foxguard here [-r] [-h] [--w:<world>] [<x> <y> <z>]`**
+
+Lists the regions and handlers present at a certain position.
+World defaults to player's current world.
+Position defaults to player's current position.
+World and position must be specified if ran from the console.
+
+Flags:
+- `r`: List only regions.
+- `h`: List only handlers.
+- `w`, `world`: Used to specify the world to check.
+
+Args:
+- `x`,`y`,`z`: Coordinates to check. Can be relative or absolute.
 
 ## /foxguard detail
 **`/foxguard detail <region [--w:<worldname>] | handler> <name> [args...]`**
