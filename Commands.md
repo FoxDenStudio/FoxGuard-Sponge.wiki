@@ -1,5 +1,5 @@
 Here are the commands in this plugin.
-You can find their permissions nodes [Here](./Command-Permissions)
+You can find their permissions nodes [Here](./Command-Permissions).
 
 ## Table of Contents
 1.  [About](#foxguard-about)
