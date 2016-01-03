@@ -3,23 +3,25 @@ You can find their permissions nodes [Here](./Command-Permissions).
 
 The first six commands are actually from FoxCore, but are currently only used in FoxGuard.
 
+"Objects" refer to Regions and Handlers.
+
 ## Table of Contents
-1.  [About](#foxguard-about)
-2.  [State](#foxguard-state)
-3.  [Add](#foxguard-add)
-4.  [Position](#foxguard-position)
-5.  [Subtract](#foxguard-subtract)
-6.  [Flush](#foxguard-flush)
-7.  [List](#foxguard-list)
-8.  [Here](#foxguard-here)
-9.  [Detail](#foxguard-detail)
-10.  [Create](#foxguard-create)
-11. [Delete](#foxguard-delete)
-12. [Modify](#foxguard-modify)
-13. [Enable/Disable](#foxguard-enabledisable)
-14. [Link](#foxguard-link)
-15. [Unlink](#foxguard-unlink)
-16. [Save](#foxguard-save)
+1.  [About](#foxguard-about) - Displays plugin info
+2.  [State](#foxguard-state) - Prints state buffer
+3.  [Add](#foxguard-add) - Adds to state buffer
+4.  [Position](#foxguard-position) - Adds position to state buffer
+5.  [Subtract](#foxguard-subtract) - Subtracts from state buffer
+6.  [Flush](#foxguard-flush) - Flushes state buffer
+7.  [List](#foxguard-list) - Lists objects
+8.  [Here](#foxguard-here) - Lists objects at a position
+9.  [Detail](#foxguard-detail) - Shows details of objects
+10. [Create](#foxguard-create) - Creates an object
+11. [Delete](#foxguard-delete) - Deletes an object
+12. [Modify](#foxguard-modify) - Modifies an object
+13. [Enable/Disable](#foxguard-enabledisable) - Enables or disables an object
+14. [Link](#foxguard-link) - Links regions and handlers
+15. [Unlink](#foxguard-unlink) - Unlinks objects
+16. [Save](#foxguard-save) - Saves objects to databases
 
 ## /foxguard about
 **`/foxguard about`**
