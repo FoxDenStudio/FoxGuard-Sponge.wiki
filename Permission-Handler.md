@@ -4,7 +4,7 @@ You need a permission manager in order to make use of this Handler. It does noth
 
 The format for permissions is:
 
-`foxguard.flags.<handlername>.<flagname>.<allow/deny>`
+`foxguard.handler.<handlername>.<flagname>.<allow/deny>`
 
 Where:
 - `handlername` is the name of the Permission Handler.
