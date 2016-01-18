@@ -147,9 +147,9 @@ Links Regions and Handlers together. If no parameters are specified, all Regions
 `/foxguard link --:world saveme fromthenether` - links the region `saveme` from the world `world` (overworld) to the handler `fromthenether`.
 
 ## /foxguard unlink
-**`/foxguard unlink [FULL | ALL]`**
+**`/foxguard unlink [FULL | EVERYTHING]`**
 
-Unlinks Regions and Handlers from each other. If no parameters are specified, the Regions in your state buffer are unlinked from the Handlers in your state buffer. If "FULL" (case sensitive) is specified, every Region and Handler in your state buffer is completely unlinked, with the exception of the Global Regions from the Global Handlers. If "ALL" (case sensitive) is specified, then all Regions and Handlers are unlinked, again with the exception of the Global Regions from the Global Handlers.
+Unlinks Regions and Handlers from each other. If no parameters are specified, the Regions in your state buffer are unlinked from the Handlers in your state buffer. If "FULL" (case sensitive) is specified, every Region and Handler in your state buffer is completely unlinked, with the exception of the Global Regions from the Global Handlers. If "EVERYTHING" (case sensitive) is specified, then all Regions and Handlers are unlinked, again with the exception of the Global Regions from the Global Handlers.
 
 ## /foxguard save
 **`/foxguard save`**
