@@ -104,7 +104,7 @@ Type
 
 **`/foxguard detail handler <handlername>`** 
 
-to get details on the handler. You will also notice that your username will be on the owners list. By default, Events caused by owners will be allowed, events caused by members will passthrough, and events caused by everyone else will be denied. If you are both an owner and a member, the permissions from the owners group will be used.
+to get details on the handler. You will also notice that your username will be on the owners list. By default, all events passthrough. You can configure flags for each individual group. If you are both an owner and a member, the permissions from the owners group will be used.
 
 To add someone to the a group, type 
 
