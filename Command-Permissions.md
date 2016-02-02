@@ -16,11 +16,10 @@ Note that all commands from foxcore can be used with any prefix, so `/foxguard s
 | /fg save | foxguard.command.save |
 | /fg unlink | foxguard.command.modify.link.unlink |
 | /fc about | foxcore.command.info.about |
-| /fc add | foxcore.command.state.add |
 | /fc debug | foxcore.command.debug.debug |
 | /fc flush | foxcore.command.state.flush |
-| /fc position | foxcore.command.state.add.position |
 | /fc state | foxcore.command.state.state |
-| /fc subtract | foxcore.command.state.subtract |
+| /fc current | foxcore.command.state.current |
+| /fc position | foxcore.command.state.add.position |
 | /fc test | foxcore.command.debug.test |
 | /fc wand | foxcore.command.wand |
