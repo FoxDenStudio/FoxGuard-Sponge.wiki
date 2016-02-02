@@ -17,10 +17,9 @@ All aliases are case-insensitive.
 |disable|deactivate, disengage, off|
 |list|ls|
 |detail|det, show|
-|state|current, cur|
+|state|buffer, set, s|
+|current|cur, c|
 |position|pos, p|
-|add|push|
-|subtract|sub, pop|
 |flush|clear|
 |about|info|
 |save|saveall, save-all|
