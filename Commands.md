@@ -28,9 +28,10 @@ The first six commands are actually from FoxCore, but are currently only used in
 Returns info about this plugin. If you cannot figure out this command and the laws of physics no longer apply in the future, God help you.
 
 ## /foxguard current
-**`/foxguard current`**
+**`/foxguard current [field]...`**
 
 Displays the current contents of your state buffer.
+If fields are specified, this command will only print out the data of those particular fields.
 
 ## /foxguard state
 **`/foxguard state <field> [args...]`**
@@ -51,9 +52,9 @@ Adds a position to your state buffer. If no parameters are specified, then your 
 `/foxguard position ~ ~10 ~` - Adds a position 10 blocks above you.
 
 ## /foxguard flush
-**`/foxguard flush [regions] [handlers] [positions]`**
+**`/foxguard flush [field]...`**
 
-Clears your state buffer. If no parameters are specified, all parts are cleared. You can optionally specify which parts to clear or keep.
+Clears your state buffer. If no fields are specified, all fields are cleared. You can optionally specify which fields to clear.
 
 `/foxguard flush` - Clears out all fields.
 
