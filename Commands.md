@@ -7,10 +7,9 @@ The first six commands are actually from FoxCore, but are currently only used in
 
 ## Table of Contents
 1.  [About](#foxguard-about) - Displays plugin info
-2.  [State](#foxguard-state) - Prints state buffer
-3.  [Add](#foxguard-add) - Adds to state buffer
+2.  [Current](#foxguard-current) - Prints state buffer
+3.  [State](#foxguard-state) - Command for manipulating the state buffer
 4.  [Position](#foxguard-position) - Adds position to state buffer
-5.  [Subtract](#foxguard-subtract) - Subtracts from state buffer
 6.  [Flush](#foxguard-flush) - Flushes state buffer
 7.  [List](#foxguard-list) - Lists objects
 8.  [Here](#foxguard-here) - Lists objects at a position
@@ -28,21 +27,15 @@ The first six commands are actually from FoxCore, but are currently only used in
 
 Returns info about this plugin. If you cannot figure out this command and the laws of physics no longer apply in the future, God help you.
 
-## /foxguard state
-**`/foxguard state`**
+## /foxguard current
+**`/foxguard current`**
 
 Displays the current contents of your state buffer.
 
-## /foxguard add
-**`/foxguard add <region [--w:<worldname>] | handler> <name>`**
+## /foxguard state
+**`/foxguard state <field> [args...]`**
 
-Adds a Region or Handler to your state buffer.
-
-`/foxguard add region hello` - Adds Region `hello` from current world.
-
-`/foxguard add handler hi` - Adds handler `hi`.
-
-`/foxguard add region --w:DIM-1 rawr` - Adds Region `rawr` from world `DIM-1`.
+Updates and manipulates the state buffer. There are various fields, each with their own commands.
 
 ## /foxguard position
 **`/foxguard position [<x> <y> <z>]`** or
@@ -56,19 +49,6 @@ Adds a position to your state buffer. If no parameters are specified, then your 
 `/foxguard position 0 0 0` - Adds the origin.
 
 `/foxguard position ~ ~10 ~` - Adds a position 10 blocks above you.
-
-## /foxguard subtract
-**`/foxguard subtract <region [--w:<world>] | handler | position> < <name> | <index> >`**
-
-Removes a Region, Handler, or position from your state buffer. Regions and Handlers are removed by name or index, positions by index only. Indexes start at 1. The world flag is ignored if an index is specified.
-
-`/foxguard subtract region hello` - Removes the Region in current world of name `hello` from the state buffer.
-
-`/foxguard subtract region --w:DIM-1 hellotoo` - Removes the Region in world `DIM-1` of name `hellotoo` from the state buffer.
-
-`/foxguard subtract handler 2` - Removes the second Handler in the state buffer from the buffer.
-
-`/foxguard subtract position 5` - Removes the fifth position in the state buffer from the buffer.
 
 ## /foxguard flush
 **`/foxguard flush [regions] [handlers] [positions]`**
