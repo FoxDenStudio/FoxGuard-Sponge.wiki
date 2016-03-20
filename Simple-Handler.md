@@ -29,9 +29,9 @@ Format:
 Modifies the owner and member lists.
 
 ### Set
-`set <owner | member | default> <flagname> <allow | deny | passthrough>`
+`set <owner | member | default> <flagname> <allow | deny | passthrough | clear>`
 
-Sets a [flag](./Flags) for a specific group.
+Sets a [flag](./Flags) for a specific group. `clear` will remove the flag completely.
 
 ### Passive
 `passive <allow | deny | passthrough | owner | member | default>`
