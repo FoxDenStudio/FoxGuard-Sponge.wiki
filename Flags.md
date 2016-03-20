@@ -18,7 +18,6 @@ Flags finally have default behavior. This is used when the flag completely passe
 |- entityclick|root|true|Fired when a player clicks an entity|
 |entityattack|entityclick|true|Fired when a player left clicks an entity|
 |entityinteract|entityclick|true|Fired when a player right clicks an entity|
-|* fluids|block|true|Fired from any fluid events|
 |playerattack|entityattack|true|Fired when a player left clicks another player (This does not include all PVP!)|
 |- spawnmob|root|true|Fired when a mob spawns|
 |spawnmobhostile|spawnmob|true|Fired when a hostile mob spawns|
