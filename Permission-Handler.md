@@ -26,5 +26,5 @@ Permission Handlers cannot be modified, as they have no configurable parameters.
 
 ## Notes
 - The name of the Handler is used as part of the permission string, which means two Permission Handlers don't check the same permissions. You can use this to require different permissions for different regions.
-- Permission Handlers will return `passthrough` by default, instead of `deny`. To make the default behavior `deny`, you can use another handler with a lower priority or give players the `foxguard.handler.<name>.all.deny` permission. You can then proceed to set individual permissions to `allow`.
+- Permission Handlers will return `passthrough` by default, instead of `deny`. To make the default behavior `deny`, you can use another handler with a lower priority or give players the `foxguard.handler.<name>.root.deny` permission. You can then proceed to set individual permissions to `allow`.
 - A similar effect can be achieved by giving everyone `root.deny` by default, and then granting permissions as normal.
