@@ -22,6 +22,9 @@ Flags finally have default behavior. This is used when the flag completely passe
 |- spawnmob|root|true|Fired when a mob spawns|
 |spawnmobhostile|spawnmob|true|Fired when a hostile mob spawns|
 |spawnmobpassive|spawnmob|true|Fired when a neutral mob spawns|
+|- playerpass|root|true|Fired when a player enters or leaves an area. Determined by handlers.|
+|playerenter|platerpass|true|Fired when a player enters an area.|
+|playerleave|platerpass|true|Fired when a player leaves an area.|
 
 Entries with a * exist in code, but are not actually triggered. As such, disabling them will have no effect yet. They will, however, be implemented soon.
 
