@@ -63,7 +63,7 @@ Once you have all your points in your state buffer and have made sure they are c
 
 Type 
 
-**`/foxguard create region <regionname> rectangular`**
+**`/foxguard create worldregion <regionname> rectangular`**
 
 This makes a new Region with a name you specify (Names must be alphanumeric and they must not start with a number.) of type `rectangular`. It also places it in the current world.
 
