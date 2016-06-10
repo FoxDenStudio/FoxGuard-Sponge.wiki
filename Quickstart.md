@@ -51,11 +51,11 @@ Go ahead and add two points: One at each corner of your spawn area. Alternativel
 
 If you accidentally add a point you didn't mean to, you can remove it. Type 
 
-**`/foxguard state position subtract`** 
+**`/foxguard state position remove`** 
 
 to remove the last position from your state buffer or use 
 
-**`/foxguard state position subtract <index>`** 
+**`/foxguard state position remove <index>`** 
 
 to remove a specific entry. Indexes start at 1.
 
