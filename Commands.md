@@ -41,7 +41,7 @@ Updates and manipulates the state buffer. There are various fields, each with th
 ## /foxguard position
 **`/foxguard position [<x> <y> <z>]`** or
 
-**`/foxguard add position [<x> <y> <z>]`**
+**`/foxguard state position add [<x> <y> <z>]`**
 
 Adds a position to your state buffer. If no parameters are specified, then your current position is used. You can optionally specify exact or relative coordinates. Syntax is the same as that of default Minecraft.
 
