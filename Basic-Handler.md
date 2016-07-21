@@ -16,11 +16,11 @@ Basic Handlers don't use parameters for their creation.
 ## Modification
 Basic handlers have four [modification](./Commands#foxguard-modify) sub-commands. 
 
-Format: (this bit may not be quite right yet... WIP TBA yadda yadda)
+Format:
 
-`/foxguard modify handler <name> <arguments...>` where arguments is as below. For example:
+`/foxguard modify handler <handlername> <arguments...>` where arguments is as below. For example:
 
-`/foxguard modify handler myhandler group member add myfriendusername myotherfriend`
+`/foxguard modify handler ArgyleSock users members add vladimirX stan0008 cuddles0ck`
 
 ### Groups
 `groups <add | remove | modify | rename | move> [groupnames]...`
@@ -46,3 +46,4 @@ Controls how events not caused by players are handled. The last 2 options tell t
 - The creator of the Basic handler is automatically added to the owners list.
 - Multiple Basic handlers can be used in conjunction with each other, if desired.
 - A low priority Basic handler can be used to block all actions in an area by default, with other handlers of higher priority allowing specific actions.
+- There is no FLARD handler.
