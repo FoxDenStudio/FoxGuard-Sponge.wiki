@@ -82,19 +82,19 @@ You can also type
 to see detailed information on a certain region. Go ahead and try it on the region you just made. If the output looks good, then it's time to move onto the next step!
 
 ## Making a Handler
-Now that we have made a region, we need to control what happens in the region. As pointed out earlier, regions do nothing to actually control the areas that they describe. To do that, we use handlers. handlers are objects that respond in some way to events without being concerned as to where they actually happen. (Some specialized handlers can be location sensitive, but we won't be using them in this tutorial.) The handler we will be using in this tutorial will cancel or allow an event. 
+Now that we have made a region, we need to control what happens in the region. As pointed out earlier, regions do nothing to actually control the areas that they describe. To do that, we use handlers. Handlers are objects that respond in some way to events without being concerned about where they actually happen. (Some specialized handlers can be location sensitive, but we won't be using them in this tutorial.) The handler we will be using in this tutorial will cancel or allow an event. 
 
 In other words, handlers, similar to regions, cannot function on their own.
 
 When handlers handle events, they can respond with either `allow`, `deny`, or `passthrough`. This will be explained a little bit more later.
 
-We will be using the simple handler for this tutorial. It is a general purpose handler and good for many things.
+We will be using the basic handler for this tutorial. It is a general purpose handler and good for many things.
 
 There generally isn't any special preparation before creating a handler, so go ahead and type 
 
-**`/foxguard create handler <handlername> simple`**
+**`/foxguard create handler <handlername> basic`**
 
-This makes a new handler of type `simple` with the name you specify. It also assigns it a priority of 0. Handlers are not tied to any particular world. This makes them usable across several worlds.
+This makes a new handler of type `basic` with the name you specify. It also assigns it a priority of 0. Handlers are not tied to any particular world. This makes them usable across several worlds.
 
 >Note on priorities. When more than one handler is notified of an event, they may not always give the same response. This is where priorities come in. A handler of a higher priority ALWAYS overrides a handler of a lower priority. If they are the same priority, a config option specifies which takes precedence. By default "DENY" has priority over "ALLOW." A handler may, however, abstain from making a decision (Letting the event "passthrough"). If all the handlers at a priority level ignore the event and let it passthrough, then the lower handlers are queried. If all handlers passthrough. The global handler decides the result.
 
