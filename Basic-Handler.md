@@ -14,7 +14,7 @@ And hover over the colored text to see what you can do. Some buttons run command
 Basic Handlers don't use parameters for their creation.
 
 ## Modification
-Basic handlers have four [modification](./Commands#foxguard-modify) commands. 
+Basic handlers have four [modification](./Commands#foxguard-modify) sub-commands. 
 
 Format: (this bit may not be quite right yet... WIP TBA yadda yadda)
 
@@ -22,20 +22,25 @@ Format: (this bit may not be quite right yet... WIP TBA yadda yadda)
 
 `/foxguard modify handler myhandler group member add myfriendusername myotherfriend`
 
-### Group
-`group <owner | member> <add | remove | set> [playernames]...`
+### Groups
+`groups <add | remove | modify | rename | move> [groupnames]...`
 
-Modifies the owner and member lists.
+Modifies the handler's groups.
 
-### Set
-`set <owner | member | default> <flagname> <allow | deny | passthrough | clear>`
+### Users
+`users [groupname] <add | remove | set> [usernames]...`
 
-Sets a [flag](./Flags) for a specific group. `clear` will remove the flag completely.
+Modifies the handler's groups. All members of another group can be targeted using #[groupname] in place of [usernames].
+
+### Flags
+`flags [groupname] <add | remove | set | move> [flags]... =<allow | deny | pass>`
+
+Sets one or more [flags](./Flags) for a specific group.
 
 ### Passive
-`passive <allow | deny | passthrough | owner | member | default>`
+`passive <allow | deny | pass | group | default> ` 
 
-Controls how events not caused by players are handled. The latter 3 options tell the Basic Handler to handle the event as if it was caused by a player from that group. For example, if it was set to "member", and snow formed on the ground, the Basic handler would treat the snow formation as if a member had placed it.
+Controls how events not caused by players are handled. The last 2 options tell the Basic Handler to handle the event as if it was caused by a player from that group. For example, if it was set to "member", and snow formed on the ground, the Basic handler would treat the snow formation as if a member had placed it.
 
 ## Notes
 - The creator of the Basic handler is automatically added to the owners list.
