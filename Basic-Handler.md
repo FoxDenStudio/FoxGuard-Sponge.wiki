@@ -14,7 +14,7 @@ And hover over the colored text to see what you can do. Some buttons run command
 Basic Handlers don't use parameters for their creation.
 
 ## Modification
-Basic Handlers have three [modification](./Commands#foxguard-modify) commands. 
+Basic Handlers have four [modification](./Commands#foxguard-modify) commands. 
 
 Format: (this bit may not be quite right yet... WIP TBA yadda yadda)
 
