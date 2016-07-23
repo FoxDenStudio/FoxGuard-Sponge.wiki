@@ -110,13 +110,13 @@ Type
 
 to get details on the handler. You will also notice that your username will be on the owners list. By default, all events passthrough. You can configure flags for each individual group. If you are both an owner and a member, the permissions from the owners group will be used.
 
-To add someone to the a group, type 
+To add someone to a group, type 
 
-**`/foxguard modify handler <handlername> groups <owners | members> add [usernames]...`**
+**`/foxguard modify handler <handlername> users [groupname] add [usernames]...`**
 
 To remove someone, type 
 
-**`/foxguard modify handler <handlername> groups <owners | members> remove [usernames]...`**
+**`/foxguard modify handler <handlername> users [groupname] remove [usernames]...`**
 
 If you are using the minecraft client, you can click on the text from `/fg detail` to add players too. Any text with a hover bubble is clickable. Try it!
 
