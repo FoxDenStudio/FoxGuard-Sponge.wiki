@@ -5,7 +5,7 @@ Basic handler has a click-to-edit interface. Use
 
 `/foxguard detail handler <name>`
 
-And hover over the colored text to see what you can do. Some buttons run commands immediately. Others suggest commands and ask you to fill out the last parameter. Still others will suggest a command that is ready to be ran, but still needs confirmation.
+and hover over the colored text to see what you can do. Some buttons run commands immediately. Others suggest commands ask you to fill out the last parameter. Still others will suggest a command that is ready to run, but still needs confirmation.
 
 ## Creation
 
@@ -35,7 +35,7 @@ Modifies the handler's groups. All members of another group can be targeted usin
 ### Flags
 `flags [groupname] <add | remove | set | move> [flags]... =<allow | deny | pass>`
 
-Sets one or more [flags](./Flags) for a specific group.
+Sets one or more [flags](./Flags) for a specific group. Don't forget the = prefix on the final parameter.
 
 ### Passive
 `passive <allow | deny | pass | group | default> ` 
@@ -45,5 +45,5 @@ Controls how events not caused by players are handled. The last 2 options tell t
 ## Notes
 - The creator of the Basic handler is automatically added to the owners list.
 - Multiple Basic handlers can be used in conjunction with each other, if desired.
-- A low priority Basic handler can be used to block all actions in an area by default, with other handlers of higher priority allowing specific actions.
+- A low priority Basic handler can be used to block all actions in an area by default, with other handlers of higher priority over-riding to allow specific actions.
 - There is no FLARD handler.
