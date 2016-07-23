@@ -8,6 +8,7 @@ Flags can also have parents. When an event fires, handlers check to see if the f
 Flags finally have default behavior. This is used when the flag completely passes through all handlers. Note that the default of the specific flag is used, and not any of its parents'. It is generally allow if the flag is used to deny an action, and it is generally deny if the flag is used to give a kind of buff.
 
 [NOTE: This list is out-of-date for v1.19.0, update TBA WIP Yadda Yadda]
+
 |Identifier|Parent|Default|Description|
 |--:|:--|:--|:--|
 |- root|*none*|*n/a*|Fired for all events. Parent of all other flags.|
