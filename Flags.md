@@ -73,7 +73,7 @@ These events are fired when a source (Often a player) does damage to another ent
 
 Format: `<base> ?(kill living) <type>`
 `base`: `root debuff damage entity`
-`type`: ?(living ?(player | (mob (passive|hostile|human)))
+`type`: `?(living ?(player | (mob (passive|hostile|human)))`
 
 Entity types are a bit more complicated, so the above format might seem confusing. Here is a breakdown of what it all means.
 The entity being referred to in this event is the entity receiving the damage. This damage is either dealt by the environment if it is a passive event (no player cause), or it is being dealt by a player (The player whose permission is in question). We are checking the permission of the source, not the target. The entity flags are describing the target. Just keep that in mind.
