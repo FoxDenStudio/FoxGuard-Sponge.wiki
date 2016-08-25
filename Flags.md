@@ -80,3 +80,7 @@ Entity types are a bit more complicated, so the above format might seem confusin
 The entity being referred to in this event is the entity receiving the damage. This damage is either dealt by the environment if it is a passive event (no player cause), or it is being dealt by a player (The player whose permission is in question). We are checking the permission of the source, not the target. The entity flags are describing the target. Just keep that in mind.
 
 We already know that the target is an entity. If the entity is living (has a health bar and can die) then the `living` flag is added. Then they can additionally be either a player or a mob, but not both. If they are one or the other, their corresponding flags are added as well. Finally, if they are a mob, they must either be passive, hostile, or a human (fake player created through SpongeAPI). The corresponding flag is then added on.
+
+Finally there's the kill flag. If the flag set fired for the damage event isn't cancelled (denied) AND the damage that is being dealt to the entity would kill it, the flag set is fired again with an additional `kill` flag. If this flag set is then denied, the target entity will appear to take damage and receive knockback, but will be left with half a heart of health.
+
+What this means is that if you cancel all damage events, nothing would happen, but if you only cancelled damage events that contained the kill flag, everything would continue taking damage, but would never die. (For those of you who play League of Legends®, think Tryndamere ult.)
