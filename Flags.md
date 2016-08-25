@@ -54,14 +54,14 @@ Each event group will have a base set of flags that all events in that group wil
 ### Block Change Events
 This group of events is fired when blocks in the world are changed somehow.
 
-Format: `<base> <type>`
-`base`: `root debuff block change`
-`type`: `place|break|modify|decay|grow|post`
+Format: `<base> <type>`  
+`base`: `root debuff block change`  
+`type`: `place | break | modify | decay | grow | post`
 
-Examples:
-A player mines a block: `root debuff block change break`
-A lever is flipped: `root debuff block change modify`
-Water turns lava into obsidian: `root debuff block change place`
+**Examples:**
+- A player mines a block: `root debuff block change break`
+- A lever is flipped: `root debuff block change modify`
+- Water turns lava into obsidian: `root debuff block change place`
 
 ### Explosion Event
 This event is fired when an explosion occurs. It is currently broken and awaiting a fix from SpongeAPI.
@@ -71,11 +71,12 @@ Format: `root debuff block change explosion`
 ### Damage Event
 These events are fired when a source (Often a player) does damage to another entity.
 
-Format: `<base> ?(kill living) <type>`
-`base`: `root debuff damage entity`
-`type`: `?(living ?(player | (mob (passive|hostile|human)))`
+Format: `<base> ?(kill living) <type>`  
+`base`: `root debuff damage entity`  
+`type`: `?(living ?(player | (mob (passive | hostile | human)))`
 
 Entity types are a bit more complicated, so the above format might seem confusing. Here is a breakdown of what it all means.
+
 The entity being referred to in this event is the entity receiving the damage. This damage is either dealt by the environment if it is a passive event (no player cause), or it is being dealt by a player (The player whose permission is in question). We are checking the permission of the source, not the target. The entity flags are describing the target. Just keep that in mind.
 
 We already know that the target is an entity. If the entity is living (has a health bar and can die) then the `living` flag is added. Then they can additionally be either a player or a mob, but not both. If they are one or the other, their corresponding flags are added as well. Finally, if they are a mob, they must either be passive, hostile, or a human (fake player created through SpongeAPI). The corresponding flag is then added on.
