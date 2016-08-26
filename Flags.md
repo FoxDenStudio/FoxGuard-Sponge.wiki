@@ -6,8 +6,8 @@ Below is a list of flags, and approximately what they represent.
 |Identifier|Description|
 |--:|:--|
 |root|All events have the root flag (with a single exception)|
-|buff|Describes something that is not normal minecraft behavior, but when allowed, adds something. (E.g. invincibility.)|
-|debuff|Describes something that is normal minecraft behavior (normally allowed), but can prevented when denied. (E.g. breaking blocks.)|
+|buff|Describes something that is not normal minecraft behavior, but when allowed, adds something. (e.g. invincibility.)|
+|debuff|Describes something that is normal minecraft behavior (normally allowed), but can prevented when denied. (e.g. breaking blocks.)|
 |interact|When a player clicks on something.|
 |primary|When the player clicks using the primary mouse button.|
 |secondary|When the player clicks using the secondary mouse button.|
