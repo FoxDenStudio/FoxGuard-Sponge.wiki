@@ -26,7 +26,7 @@ Below is a list of flags, and approximately what they represent.
 |spawn|Describes events where an entity is being spawned|
 |entity|Describes events where a target entity is involved|
 |living|When said target entity is living.|
-|mob|When said living target entity is a mob. (Capable of AI)|
+|mob|When said target living entity is a mob. (Capable of AI)|
 |passive|When said target mob is not aggressive (Like cows)|
 |hostile|When said target mob is aggressive. (Like zombies)|
 |human|When said target mob is a human. (Fake player created through SpongeAPI)|\
