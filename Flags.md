@@ -22,7 +22,7 @@ Below is a list of flags, and approximately what they represent.
 |explosion|Describes explosion events.|
 |damage|Describes events where the the source cause is doing damage to an entity.|
 |kill|Describes events where damage would kill the target|
-|*ignite|Describes events where an entity is being lit on fire|
+|ignite*|Describes events where an entity is being lit on fire|
 |spawn|Describes events where an entity is being spawned|
 |entity|Describes events where a target entity is involved|
 |living|When said target entity is living.|
