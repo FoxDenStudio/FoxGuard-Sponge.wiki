@@ -83,4 +83,4 @@ We already know that the target is an entity. If the entity is living (has a hea
 
 Finally there's the kill flag. If the flag set fired for the damage event isn't cancelled (denied) AND the damage that is being dealt to the entity would kill it, the flag set is fired again with an additional `kill` flag. If this flag set is then denied, the target entity will appear to take damage and receive knockback, but will be left with half a heart of health. It is also worth noting that only living entities can be killed.
 
-What this means is that if you cancel all damage events, nothing would happen, but if you only cancelled damage events that contained the kill flag, everything would continue taking damage, but would never die. (For those of you who play League of Legends®, think Tryndamere ult.)
+What this means is that if you cancel all damage events, nothing would happen, but if you only cancelled damage events that contained the kill flag, everything would continue taking damage, but would never die. (For those of you who play League of Legends, think Tryndamere ult.)
