@@ -52,7 +52,7 @@ Each event group will have a base set of flags that all events in that group wil
 - Words in angle brackets are groups. They are described below the format.
 - The question mark prefix "?" is used to denote optional flags or groups.
 - Parentheses are used to denote local (unnamed) groups.
-- The pipe symbol "|" is used to denote an OR relationship within a local group.
+- The pipe symbol "|" is used to denote an OR relationship within a group.
 - Sometimes the same flag can appear twice due to the use of optionals. Just disregard the second instance.
 
 ### Block Change Events
