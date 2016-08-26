@@ -99,7 +99,7 @@ These flags control whether the source player should take damage.
 
 Format: `root buff invincible ?undying`
 
-The invincibility flags are related to the damage event, with the difference being the source and target. These flags describe now whether the target should take damage, but the source. The source being the player whose permission is being checked. This is a buff.
+The invincibility flags are related to the damage event, with the difference being the source and target. These flags describe now whether the source should take damage, not the target, as there is no target. The source is the player whose permission is being checked. This is a buff.
 
 If the flag is denied, AND the damage would kill the player, the flag set is fired again with the `undying` flag.
 This behaves exactly the same as the `kill` flag in the event above.
