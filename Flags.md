@@ -16,7 +16,7 @@ Below is a list of flags, and approximately what they represent.
 |place|When blocks are placed. (New block ID)|
 |break|When blocks are broken. (Changes to block ID of air)|
 |modify|When blocks are modified. (Same block ID, different data)|
-|decay|When blocks decay. (Whatever SpongeAPI means by that)|
+|decay|When blocks decay. (Whatever SpongeAPI means by that. Probably leaves and MAYBE fire.)|
 |grow|When blocks grow. (Like crops and stuff)|
 |post|Describes events in which a combination of various changes are packed into one event. (Pistons behave this way for example.)|
 |explosion|Describes explosion events.|
