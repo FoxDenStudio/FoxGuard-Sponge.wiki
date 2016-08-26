@@ -45,7 +45,7 @@ Flags with a * next to them are in the code, but don't do anything YET. They wil
 
 # List of Events
 Below is a list of events, and what flag sets they produce.
-Each event group will have a base set of flags that all events in that group will have. They will then have variable flags in addition to the base flags to differentiate between events.
+Each event group will have a base set of flags that all events in that group will have. They may then have variable flags in addition to the base flags to differentiate between events.
 
 **Format syntax:**
 - Words without any marks are flags.
