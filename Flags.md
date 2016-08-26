@@ -1,4 +1,4 @@
-Foxguard has a bunch of flags that are associated with various events. When an event occurs, FoxGuard produces a set of flags that combine to form a unique description of that event. The key point here is that for every event, there are multiple flags that are fired in a set. Handlers sort these sets using "matcher" sets.
+Foxguard has a bunch of flags that are associated with various events. When an event occurs, FoxGuard produces a set of flags that combine to form a unique description of that event. The key point here is that for every event, there are multiple flags that are fired in a set. Handlers sort these sets using "matcher" sets. It is worth noting that flag sets are unordered, and any apparent order is for organization's sake.
 
 # List of Flags
 Below is a list of flags, and approximately what they represent.
@@ -38,6 +38,10 @@ Below is a list of flags, and approximately what they represent.
 |undying|Describes whether the source player should be immune to death. This is also a buff.|
 
 Flags with a * next to them are in the code, but don't do anything YET. They will do stuff soon.
+
+### Additional Notes
+- Flag sets that contain the buff flag will default to deny if handlers return passthrough.
+- Likewise, flag sets that contain the debuff flag will default to allow if handlers return passthrough.
 
 # List of Events
 Below is a list of events, and what flag sets they produce.
@@ -84,3 +88,26 @@ We already know that the target is an entity. If the entity is living (has a hea
 Finally there's the kill flag. If the flag set fired for the damage event isn't cancelled (denied) AND the damage that is being dealt to the entity would kill it, the flag set is fired again with an additional `kill` flag. If this flag set is then denied, the target entity will appear to take damage and receive knockback, but will be left with half a heart of health. It is also worth noting that only living entities can be killed.
 
 What this means is that if you cancel all damage events, nothing would happen, but if you only cancelled damage events that contained the kill flag, everything would continue taking damage, but would never die. (For those of you who play League of Legends, think Tryndamere ult.)
+
+**Examples:**
+- Player punches a pig: `root debuff damage entity living mob passive`
+- Player shoots an arrow at another player: `root debuff damage entity living player`
+- Player strikes a zombie and is about to kill it: `root debuff damage kill entity living mob hostile`
+
+### Invincibility
+These flags control whether the source player should take damage.
+
+Format: `root buff invincible ?undying`
+
+The invincibility flags are related to the damage event, with the difference being the source and target. These flags describe now whether the target should take damage, but the source. The source being the player whose permission is being checked. This is a buff.
+
+If the flag is denied, AND the damage would kill the player, the flag set is fired again with the `undying` flag.
+This behaves exactly the same as the `kill` flag in the event above.
+
+If the difference between `invincible` and `damage` is still confusing to you, think of it this way:
+
+`damage` is when you punch something.
+
+`invincible` is when something punches you.
+
+### 
