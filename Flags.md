@@ -58,8 +58,7 @@ Each event group will have a base set of flags that all events in that group wil
 ### Block Change Events
 This group of events is fired when blocks in the world are changed somehow.
 
-Format: `<base> <type>`  
-`base`: `root debuff block change`  
+Format: `root debuff block change <type>`   
 `type`: `place | break | modify | decay | grow | post`
 
 **Examples:**
@@ -110,4 +109,24 @@ If the difference between `invincible` and `damage` is still confusing to you, t
 
 `invincible` is when something punches you.
 
-### 
+### Block Interaction Events
+These events are fired for when a player clicks on a block.
+
+Format: `root debuff interact block (primary | secondary)`
+
+Should be pretty simple. `primary` refers to the primary mouse button, which is usually the left mouse button. It's the button you use to break blocks. Likewise, `secondary` refers to the secondary mouse button, which is usually the right mouse button. It is also the button you use to place blocks.
+
+### Entity Interaction Events
+These events are fired for when a player clicks on an entity.
+
+Format: `root debuff interact entity <type> (primary | secondary)`
+`type`: `?(living ?(player | (mob (passive | hostile | human)))`
+
+Works the same way as the block interaction events, but with entities instead. See the damage event for details on entity type flags.
+
+### Player Movement Events
+FoxGuard allows control over the entering and leaving of areas.
+
+Format: `root debuff pass (enter | exit)`
+
+Player movement needs a bit of explanation.
