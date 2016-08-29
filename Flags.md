@@ -129,4 +129,4 @@ FoxGuard allows control over the entering and leaving of areas.
 
 Format: `root debuff pass (enter | exit)`
 
-Player movement needs a bit of explanation.
+Player movement needs a bit of explanation. These flags are fired when a player enters or leaves a handler's area of effect. The area of effect for a handler is defined as the combined area of all the regions the handler is linked to. This makes it so that if a handler is linked to two or more adjacent regions, walking between those regions does not fire anything. If a player simultaneously leaves a handler and enters a different handler in the same tick, FoxGuard uses the handler's priorities to figure out whether the player should be allowed to move or not. 
