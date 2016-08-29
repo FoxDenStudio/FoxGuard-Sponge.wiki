@@ -1,3 +1,5 @@
+# (BROKEN AS OF 0.19!!!)
+
 The Permission Handler is the most straightforward Handler in this plugin. It simply checks for flags as permissions. Events without a player cause are ignored.
 
 You need a permission manager in order to make use of this Handler. It does nothing on its own.
