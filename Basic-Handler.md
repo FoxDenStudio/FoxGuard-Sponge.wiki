@@ -38,7 +38,7 @@ Modifies the handler's groups. All members of another group can be targeted usin
 Sets one or more [flags](./Flags) for a specific group. Don't forget the = prefix on the tristate value.
 
 ### Passive
-`passive <allow | deny | pass | group | default> ` 
+`passive <allow | deny | pass | (group <groupname>) | default> ` 
 
 Controls how events not caused by players are handled. The last 2 options tell the Basic Handler to handle the event as if it was caused by a player from that group. For example, if it was set to "member", and snow formed on the ground, the Basic handler would treat the snow formation as if a member had placed it.
 
