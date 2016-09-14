@@ -35,7 +35,7 @@ Modifies the handler's groups. All members of another group can be targeted usin
 ### Flags
 `flags [groupname] <add | remove | set | move> [flags]... =<allow | deny | pass>`
 
-Sets one or more [flags](./Flags) for a specific group. Don't forget the = prefix on the final parameter.
+Sets one or more [flags](./Flags) for a specific group. Don't forget the = prefix on the tristate value.
 
 ### Passive
 `passive <allow | deny | pass | group | default> ` 
