@@ -67,7 +67,7 @@ Format: `root debuff block change <type>`
 - Water turns lava into obsidian: `root debuff block change place`
 
 ### Explosion Event
-This event is fired when an explosion occurs. It is currently broken and awaiting a fix from SpongeAPI.
+This event is fired when an explosion occurs.
 
 Format: `root debuff block change explosion`
 
@@ -130,3 +130,15 @@ FoxGuard allows control over the entering and leaving of areas.
 Format: `root debuff pass (enter | exit)`
 
 Player movement needs a bit of explanation. These flags are fired when a player enters or leaves a handler's area of effect. The area of effect for a handler is defined as the combined area of all the regions the handler is linked to. This makes it so that if a handler is linked to two or more adjacent regions, walking between those regions does not fire anything. If a player simultaneously leaves a handler and enters a different handler in the same tick, FoxGuard uses the handler's priorities to figure out whether the player should be allowed to move or not. 
+
+## Some Examples
+
+Sometimes the best way to get the hang of things is to have a few working examples. Here are some flag sets that do common things that you can add to your handlers:
+- Deny PVP: player `damage =deny`
+- Prevent building and breaking blocks: `block place =deny` *and* `block break =deny`
+- Stop building, breaking, use of doors, levers, and most things: `block change =deny`
+- Stop players messing with anything at all: `change =deny`
+- Keep players out: `enter =deny`
+- Prevent Explosions: `explosion =deny` (This must be given to the group assigned to the Passive handler)
+- Make players immortal: `undying =allow`
+- Make players invulnerable: `invincible = true`
