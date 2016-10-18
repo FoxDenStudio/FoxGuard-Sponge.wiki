@@ -134,7 +134,7 @@ Player movement needs a bit of explanation. These flags are fired when a player 
 ## Some Examples
 
 Sometimes the best way to get the hang of things is to have a few working examples. Here are some flag sets that do common things that you can add to your handlers:
-- Deny PVP: player `damage =deny`
+- Deny PVP: `player damage =deny`
 - Prevent building and breaking blocks: `block place =deny` *and* `block break =deny`
 - Stop building, breaking, use of doors, levers, and most things: `block change =deny`
 - Stop players messing with anything at all: `change =deny`
