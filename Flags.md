@@ -139,6 +139,7 @@ Sometimes the best way to get the hang of things is to have a few working exampl
 - Stop building, breaking, use of doors, levers, and most things: `block change =deny`
 - Stop players messing with anything at all: `block =deny`
 - Keep players out: `enter =deny`
-- Prevent Explosions: `explosion =deny` (This must be given to the group assigned to the Passive handler. It's a bug.)
 - Make players immortal: `undying =allow`
 - Make players invulnerable: `invincible =true`
+- Prevent explosions: `explosion =deny` (This must be given to the group assigned to the Passive handler. It's a bug.)
+- Cancel mob spawning: `spawn mob =deny` (This must be given to the group assigned to the Passive handler.)
