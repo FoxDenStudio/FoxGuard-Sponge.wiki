@@ -13,7 +13,7 @@ and hover over the colored text to see what you can do. Some buttons run command
 Group Handlers don't use parameters for their creation.
 
 ## Modification
-Group handlers have four [modification](./Commands#foxguard-modify) sub-commands. 
+Group handlers have three [modification](./Commands#foxguard-modify) sub-commands. 
 
 Format:
 
