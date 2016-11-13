@@ -11,7 +11,7 @@ and hover over the colored text to see what you can do. Some buttons run command
 
 `/foxguard create handler <name> basic <template>`
 
-Basic handlers take a single parameter for their creation. This parameter is the template that will be used to create the handler. There are a few handler templates to choose from:
+Basic handlers require a single parameter for their creation. This parameter is the template that will be used to create the handler. There are a few handler templates to choose from:
 
 - `bare`: A completely blank handler.
 - `skeleton`: A handler with just an owners and members group.
