@@ -1,4 +1,4 @@
-# (BROKEN AS OF 0.19!!!)
+# IMPORTANT NOTE: The Permission Handler is discontinued, and will only function with FoxGuard versions prior to 0.19.
 
 The Permission Handler is the most straightforward Handler in this plugin. It simply checks for flags as permissions. Events without a player cause are ignored.
 
