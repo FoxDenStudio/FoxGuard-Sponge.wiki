@@ -32,7 +32,7 @@ Modifies the handler's groups.
 Sets one or more [flags](./Flags) for a specific group. Don't forget the = prefix on the tristate value.
 
 ### Permissions
-`group modify --p:[new.permission.string]`
+`group modify <groupname> --p:[new.permission.string]`
 
 The permission string used for any group in a Group handler may be altered to your taste, within API limitations. This can allow the creation of root permissions that cover different sets of group handlers, if desired.
 
