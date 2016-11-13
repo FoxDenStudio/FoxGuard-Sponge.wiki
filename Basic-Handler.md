@@ -9,9 +9,16 @@ and hover over the colored text to see what you can do. Some buttons run command
 
 ## Creation
 
-`/foxguard create handler <name> basic`
+`/foxguard create handler <name> basic <template>`
 
-Basic Handlers don't use parameters for their creation.
+Basic handlers take a single parameter for their creation. This parameter is the template that will be used to create the handler. There are a few handler templates to choose from:
+
+- `bare`: A completely blank handler.
+- `skeleton`: A handler with just an owners and members group.
+- `default`: Everything from the `skeleton` template, with owners given all permissions explicitly. The creator is also added to the owners group, if they are a player. The passive setting is set to the default group.
+- `passive`: A handler that has a single passive group, with the passive setting set to that group.
+- `easy`: Everything from `default` and `passive`. Passive setting is set to passive group.
+- `plugandplay`: Everything from `easy`, with a handful of the most common flag configurations thrown in as an example.
 
 ## Modification
 Basic handlers have four [modification](./Commands#foxguard-modify) sub-commands. 
