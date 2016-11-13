@@ -8,6 +8,6 @@ Here is a listing of various objects in FoxGuard as well as links to their respe
 ### Handlers
 - [Basic](./Basic-Handler)
 - Passive
-- [Permission](./Permission-Handler)  (FoxGuard v 0.19 and before)
+- [Permission](./Permission-Handler)  (FoxGuard v 0.18 and before)
 - [Group](./Group-Handler)  (FoxGuard 0.20 and beyond)
 - Global
