@@ -27,7 +27,7 @@ Format:
 Modifies the handler's groups.
 
 ### Flags
-`flags [groupname] <add | remove | set | move> [flags]... =<allow | deny | pass>`
+`flags <groupname> <add | remove | set | move> [flags]... =<allow | deny | pass>`
 
 Sets one or more [flags](./Flags) for a specific group. Don't forget the = prefix on the tristate value.
 
