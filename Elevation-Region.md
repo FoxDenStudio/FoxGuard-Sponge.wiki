@@ -1,7 +1,7 @@
 The Elevation Region is a single dimensional Region defined between two elevation (Y coordinates) that extends infinitely in the horizontal direction. It is often used to set build height limits.
 
 ## Creation
-`/foxguard create region <name> elevation [y]...`
+`/foxguard create worldregion <name> elevation [y]...`
 
 This is how Elevation Regions are made.
 
