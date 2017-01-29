@@ -1,7 +1,7 @@
 The Cuboid Region is a three dimensional Region in the shape of a rectangular prism, or cuboid.
 
 ## Creation
-`/foxguard create region <name> cuboid [<x> <y> <z>]...`
+`/foxguard create worldregion <name> cuboid [<x> <y> <z>]...`
 
 This is how Cuboid Regions are made.
 
