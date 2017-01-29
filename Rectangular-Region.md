@@ -1,7 +1,7 @@
 The Rectangular Region is a two dimensional Region that extends vertically to the world height boundaries.
 
 ## Creation
-`/foxguard create region <name> rectangular [<x> <z>]...`
+`/foxguard create worldregion <name> rectangular [<x> <z>]...`
 This is how Rectangular Regions are made.
 
 1. All the positions in the state buffer are copied to a list.
