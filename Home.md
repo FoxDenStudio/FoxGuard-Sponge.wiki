@@ -11,6 +11,7 @@ Here you will find documentation and how-tos for this plugin.
 
 ## Quick Navigation
 
+- [EAQ](./Excessively-Asked-Questions) - This is for questions that just get asked too often, so here are the answers.
 - [Quickstart](./Quickstart) - Go here if you don't know what you're doing yet.
 - [Commands](./Commands) - List of commands and how to use them.
 - [Flags](./Flags) - Reference for flag identifiers.
