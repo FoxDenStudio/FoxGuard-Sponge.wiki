@@ -3,7 +3,14 @@ Here you will find documentation and how-tos for this plugin.
 
 [Sponge Forum Post](https://forums.spongepowered.org/t/world-protection-foxguard-the-flexible-world-protection-solution/9952)
 
+## Links
+
+- [Sponge Forum Post](https://forums.spongepowered.org/t/world-protection-foxguard-the-flexible-world-protection-solution/9952) - Here is where most of the information about the project is located.
+- [IRC Webchat](http://webchat.esper.net/?channels=foxden) - irc.esper.net - #foxden
+- [Discord](https://discord.gg/dtYZFWM) - I kinda hang out here.
+
 ## Quick Navigation
+
 - [Quickstart](./Quickstart) - Go here if you don't know what you're doing yet.
 - [Commands](./Commands) - List of commands and how to use them.
 - [Flags](./Flags) - Reference for flag identifiers.
