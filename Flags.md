@@ -29,8 +29,9 @@ Below is a list of flags, and approximately what they represent.
 |mob|When said target living entity is a mob. (Capable of AI)|
 |passive|When said target mob is not aggressive (Like cows)|
 |hostile|When said target mob is aggressive. (Like zombies)|
-|human|When said target mob is a human. (Fake player created through SpongeAPI)|\
+|human|When said target mob is a human. (Fake player created through SpongeAPI)|
 |player|When said target living entity is a real player. (Which means they are not a mob)|
+|hanging|When said target entity (non-living) is hangable. This includes pictures, item frames, and lead posts.|
 |pass|When a player tries to pass in and out of a handler's area of effect.|
 |enter|When the player enters said area.|
 |exit|When the player exits said area.|
@@ -76,7 +77,7 @@ These events are fired when a source (Often a player) does damage to another ent
 
 Format: `<base> ?(kill living) <type>`  
 `base`: `root debuff damage entity`  
-`type`: `?(living ?(player | (mob (passive | hostile | human)))`
+`type`: `?(living ?(player | (mob (passive | hostile | human)) | hanging)`
 
 Entity types are a bit more complicated, so the above format might seem confusing. Here is a breakdown of what it all means.
 
@@ -119,8 +120,8 @@ Should be pretty simple. `primary` refers to the primary mouse button, which is 
 ### Entity Interaction Events
 These events are fired for when a player clicks on an entity.
 
-Format: `root debuff interact entity <type> (primary | secondary)`
-`type`: `?(living ?(player | (mob (passive | hostile | human)))`
+Format: `root debuff interact entity <type> (primary | secondary)`   
+`type`: `?(living ?(player | (mob (passive | hostile | human)) | hanging)`
 
 Works the same way as the block interaction events, but with entities instead. See the damage event for details on entity type flags.
 
