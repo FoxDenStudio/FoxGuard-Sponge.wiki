@@ -10,6 +10,7 @@ The first six commands are actually from FoxCore, but are currently only used in
 2.  [Current](#foxguard-current) - Prints state buffer
 3.  [State](#foxguard-state) - Command for manipulating the state buffer
 4.  [Position](#foxguard-position) - Adds position to state buffer
+5.  [Wand](#foxguard-wand) - Gives the user a wand
 6.  [Flush](#foxguard-flush) - Flushes state buffer
 7.  [List](#foxguard-list) - Lists objects
 8.  [Here](#foxguard-here) - Lists objects at a position
@@ -50,6 +51,11 @@ Adds a position to your state buffer. If no parameters are specified, then your 
 `/foxguard position 0 0 0` - Adds the origin.
 
 `/foxguard position ~ ~10 ~` - Adds a position 10 blocks above you.
+
+## /foxguard wand
+**`/foxguard wand [type]`**
+
+Gives you a wand. Current Wand Types available are `position` (for selection) and `counter` (mostly harmless). Wands may also carry custom colours, see the #foxguard-wand page.
 
 ## /foxguard flush
 **`/foxguard flush [field]...`**
