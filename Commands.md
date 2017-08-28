@@ -55,7 +55,7 @@ Adds a position to your state buffer. If no parameters are specified, then your 
 ## /foxguard wand
 **`/foxguard wand [type]`**
 
-Gives you a wand. Current Wand Types available are `position` (for selection) and `counter` (mostly harmless). Wands may also carry custom colours, see the #foxguard-wand page.
+Gives you a wand. Current Wand Types available are `position` (for selection) and `counter` (mostly harmless). Wands may also carry custom colours, see the [Wand Customisation](./wand-customisation) page.
 
 ## /foxguard flush
 **`/foxguard flush [field]...`**
