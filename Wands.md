@@ -1,5 +1,8 @@
 There are various kinds of wands for various things. So far there's only a few wands, but their information is listed here.
 
+1. [Position Wand](#Position-Wand)
+2. [Counter Wand](#Counter-Wand)
+
 ## Position Wand
 
 Position wands are used to mark positions. Right click to add, left click to remove.
