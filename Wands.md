@@ -1,5 +1,7 @@
 There are various kinds of wands for various things. So far there's only a few wands, but their information is listed here.
 
+## Table of Contents
+
 1. [Position Wand](#Position-Wand)
 2. [Counter Wand](#Counter-Wand)
 
