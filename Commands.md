@@ -53,9 +53,9 @@ Adds a position to your state buffer. If no parameters are specified, then your 
 `/foxguard position ~ ~10 ~` - Adds a position 10 blocks above you.
 
 ## /foxguard wand
-**`/foxguard wand [type]`**
+**`/foxguard wand <type>`**
 
-Gives you a wand. Current Wand Types available are `position` (for selection) and `counter` (mostly harmless). Wands may also carry custom colours, see the [Wand Customisation](./wand-customisation) page.
+Gives you a wand. Current Wand Types available are `position` (for selection) and `counter` (mostly harmless). Position wands may also carry custom colours, see the [Wands](./Wands) page.
 
 ## /foxguard flush
 **`/foxguard flush [field]...`**
