@@ -19,15 +19,15 @@ Selecting positions using a number of different colored wands can provide a usef
 
 Wands can only remove positions of their own color.
 
-Rainbow wands are a silly variant of colored wands that select positions using random colors. They can be used to remove positions of *any* color.
-
 To create a position wand with a custom colour, use the following command:
 
 `/fg wand position --color:<color>`
 
 where color is the name or hex code any one of the 16 Minecraft chat colors. Use tab completion if you need help. 
 
-Create a rainbow wand using:
+Rainbow wands are a silly variant of colored wands that select positions using random colors. They can be used to remove positions of *any* color.
+
+You can create a rainbow wand using:
 
 `/fg wand position --rainbow`
 
