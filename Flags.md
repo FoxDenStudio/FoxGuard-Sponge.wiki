@@ -1,5 +1,17 @@
 FoxGuard has a bunch of flags that are associated with various events. When an event occurs, FoxGuard produces a set of flags that combine to form a unique description of that event. The key point here is that for every event, there are multiple flags that are fired in a set. Handlers sort these sets using "matcher" sets. It is worth noting that flags in a flag set are unordered, and any apparent order is for organization's sake. However this is just within a flag set. If there are multiple flag sets involved, then the order will matter in between the sets.
 
+# Table of Contents
+1. [List of Flags](#list-of-flags)
+2. [List of Events](#list-of-events)
+    1. [Block Change Events](#block-change-events)
+    2. [Explosion Event](#explosion-event)
+    3. [Damage Event](#damage-event)
+    4. [Invincibility](#invincibility)
+    5. [Block Interaction Events](#block-interaction-events)
+    6. [Entity Interaction Events](#entity-interaction-events)
+    7. [Player Movement Events](#player-movement-events)
+3. [Some Examples](#some-examples)
+
 # List of Flags
 Below is a list of flags, and approximately what they represent.
 
@@ -48,7 +60,7 @@ Flags with a * next to them are in the code, but don't do anything YET. They wil
 Below is a list of events, and what flag sets they produce.
 Each event group will have a base set of flags that all events in that group will have. They may then have variable flags in addition to the base flags to differentiate between events.
 
-**Format syntax:**
+#### Format syntax
 - Words without any marks are flags.
 - Words in angle brackets are groups. They are described below the format.
 - The question mark prefix "?" is used to denote optional flags or groups.
