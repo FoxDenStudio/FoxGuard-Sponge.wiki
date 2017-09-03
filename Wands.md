@@ -2,8 +2,8 @@ There are various kinds of wands for various things. So far there's only a few w
 
 ## Table of Contents
 
-1. [Position Wand](#Position-Wand)
-2. [Counter Wand](#Counter-Wand)
+1. [Position Wand](#position-wand)
+2. [Counter Wand](#counter-wand)
 
 ## Position Wand
 
