@@ -7,7 +7,7 @@ Here you will find documentation and how-tos for this plugin.
 
 - [Sponge Forum Post](https://forums.spongepowered.org/t/world-protection-foxguard-the-flexible-world-protection-solution/9952) - Here is where most of the information about the project is located.
 - [IRC Webchat](http://webchat.esper.net/?channels=foxden) - irc.esper.net - #foxden
-- [Discord](https://discord.gg/dtYZFWM) - I kinda hang out here.
+- [Discord](https://discord.gg/yZPEeS6) - I kinda hang out here.
 
 ## Quick Navigation
 
