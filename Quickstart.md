@@ -92,9 +92,9 @@ We will be using the basic handler for this tutorial. It is a general purpose ha
 
 There generally isn't any special preparation before creating a handler, so go ahead and type 
 
-**`/foxguard create handler <handlername> basic`**
+**`/foxguard create handler <handlername> basic easy`**
 
-This makes a new handler of type `basic` with the name you specify. It also assigns it a priority of 0. Handlers are not tied to any particular world. This makes them usable across several worlds.
+This makes a new handler of type `basic` with the name you specify, using the `easy` template. This template does most of the structural setup of the handler for you, so you can start configuring the flags immediately. The command also assigns it a priority of 0. Handlers are **not** tied to any particular world. This makes them usable across several worlds.
 
 >Note on priorities. When more than one handler is notified of an event, they may not always give the same response. This is where priorities come in. A handler of a higher priority ALWAYS overrides a handler of a lower priority. If they are the same priority, a config option specifies which takes precedence. By default "DENY" has priority over "ALLOW." A handler may, however, abstain from making a decision (Letting the event "passthrough"). If all the handlers at a priority level ignore the event and let it passthrough, then the lower handlers are queried. If all handlers passthrough. The global handler decides the result.
 
