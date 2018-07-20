@@ -3,6 +3,18 @@ Here you will find documentation and how-tos for this plugin.
 
 [Sponge Forum Post](https://forums.spongepowered.org/t/world-protection-foxguard-the-flexible-world-protection-solution/9952)
 
+## Downloading
+When you are downloading FoxGuard and FoxCore, it might be confusing which jar to grab. Here is a short guide:
+
+### If you are a player or server owner
+- Download the `-server.jar` for a Minecraft server
+- Download the `-client.jar` for a Minecraft client
+
+### If you are a plugin or mod developer wishing to use my plugin as a dependency
+- You really should be using Maven or Gradle to do dependency resolution. You can find the config on the forum post.
+- Download the unlabeled jar for the compiled binary without shadowed dependencies
+- Download the `-sources.jar` for the sources
+
 ## Links
 
 - [Sponge Forum Post](https://forums.spongepowered.org/t/world-protection-foxguard-the-flexible-world-protection-solution/9952) - Here is where most of the information about the project is located.
