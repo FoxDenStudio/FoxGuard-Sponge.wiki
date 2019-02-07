@@ -1,4 +1,4 @@
-There are various kinds of wands for various things. So far there's only a few wands, but their information is listed here.
+There are various kinds of wands for various things. So far there's only a few wands, but their information is listed here. You'll need the permissions `foxcore.command.wand` and `foxcore.command.state` to use them, if you use a permissions plugin.
 
 ## Table of Contents
 
